@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="theme-color" content="#10141c">
@@ -12,7 +12,7 @@
 <style>
 *{box-sizing:border-box} :root{color-scheme:dark;--bg:#10141c;--panel:#191f2a;--line:#303846;--muted:#a5afbf;--accent:#e8b879}body{margin:0;background:var(--bg);color:#f1f3f7;font:15px -apple-system,BlinkMacSystemFont,system-ui,sans-serif}header{position:sticky;top:0;z-index:2;background:var(--bg);padding:calc(14px + env(safe-area-inset-top)) 20px 14px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:13px}header img{width:40px;height:40px;border-radius:11px}h1{font-size:18px;letter-spacing:.02em;margin:0}small{color:var(--muted);line-height:1.5}header .brand{flex:1}main{max-width:920px;margin:auto;padding:22px 16px calc(24px + env(safe-area-inset-bottom))}section{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:16px}h2{font-size:17px;margin:0 0 16px;letter-spacing:.01em}input,select,textarea,button{width:100%;padding:13px;border-radius:11px;font:inherit;margin:6px 0}input,select,textarea{background:var(--bg);color:#fff;border:1px solid var(--line);font-size:16px}button{background:var(--accent);color:#21180d;border:0;cursor:pointer;font-weight:650}button:disabled{opacity:.45;cursor:not-allowed}.secondary{background:#293240;color:#f1f3f7}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.metric{padding:14px;background:var(--bg);border:1px solid #282f3b;border-radius:12px;color:var(--muted);font-size:13px}.metric strong{display:block;font-size:18px;margin-top:8px;color:#f1f3f7;overflow-wrap:anywhere}.run{padding:14px 0;border-bottom:1px solid var(--line)}a{color:var(--accent)}#message{white-space:pre-wrap;overflow-wrap:anywhere;color:var(--muted)}label{display:block;margin-top:10px;color:var(--muted)}[hidden]{display:none!important}.menuButton{width:44px;height:44px;background:transparent;color:#fff;border:1px solid var(--line);padding:10px;display:grid;place-items:center}.menuButton svg{width:23px;height:23px}#shade{position:fixed;inset:0;background:#0009;z-index:4}#drawer{position:fixed;top:0;bottom:0;left:0;width:min(84vw,320px);background:var(--panel);z-index:5;padding:calc(20px + env(safe-area-inset-top)) 18px calc(20px + env(safe-area-inset-bottom));display:flex;flex-direction:column;box-shadow:12px 0 40px #0005}.drawerTitle{display:flex;align-items:center;gap:12px;margin-bottom:24px}.drawerTitle img{width:46px;border-radius:12px}.drawerTitle button{margin-left:auto;width:36px;padding:8px;background:transparent;color:white;font-size:22px}.navitem{text-align:left;background:transparent;color:#f1f3f7;border-bottom:1px solid var(--line);border-radius:0;padding:16px 8px}.navitem:hover,.navitem:focus-visible{background:#293240}.drawerFooter{margin-top:auto;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:13px;line-height:1.7}.eyebrow{color:var(--accent);font-size:11px;letter-spacing:.15em;text-transform:uppercase;margin-bottom:7px}section{scroll-margin-top:110px}@media(max-width:480px){section{padding:16px}main{padding:16px 12px}h1{font-size:16px}}
 
-/* V12.1B shell: only one main section visible; safe-area-aware fixed tabs. */
+/* V12.2 shell: only one main section visible; safe-area-aware fixed tabs. */
 header{padding:calc(10px + env(safe-area-inset-top)) 12px 10px;gap:8px;min-height:62px}
 header img{width:36px;height:36px;flex:none}header .brand{min-width:0}header h1{font-size:clamp(13px,3.7vw,18px);white-space:nowrap}header small{font-size:11px;display:block;overflow-wrap:anywhere}
 .backNav{width:auto;min-width:44px;min-height:44px;color:var(--accent);background:transparent;border:1px solid var(--line);font-size:20px;padding:5px 8px;margin:0;flex:none}.backNav span{font-size:12px;vertical-align:middle}
@@ -26,10 +26,17 @@ main{padding:16px 14px calc(95px + env(safe-area-inset-bottom));min-height:65vh}
 button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media(min-width:700px){.spaceGrid{grid-template-columns:repeat(3,minmax(0,1fr))}#bottomNav{padding-left:max(12px,calc((100vw - 920px)/2));padding-right:max(12px,calc((100vw - 920px)/2))}}
 @media(max-width:350px){.backNav span{display:none}header h1{font-size:13px}.spaceTile{padding:9px}main{padding-left:9px;padding-right:9px}}
+/* iPhone : éviter le zoom de page et le zoom automatique au focus. */
+html,body{-webkit-text-size-adjust:100%;touch-action:pan-x pan-y}
+button,a,input,select,textarea,summary,label{touch-action:manipulation}
+@media(pointer:coarse){input:not([type=checkbox]):not([type=radio]),select,textarea{font-size:16px!important}}
+#u-autoRuns .entry{margin-top:8px}#u-autoRuns .entry a{display:block;margin-top:8px}
+#u-autoStatus{overflow-wrap:anywhere}
+#u-template{margin-bottom:10px}
 </style>
 </head>
 <body>
-<header><button id="backNav" class="backNav" type="button" aria-label="Retour à la page précédente" hidden>‹ <span>Retour</span></button><img src="icon.png" alt=""><div class="brand"><h1>AI CONTROL CENTER</h1><small id="pageName">Centre de commandement · V12.1B</small></div></header>
+<header><button id="backNav" class="backNav" type="button" aria-label="Retour à la page précédente" hidden>‹ <span>Retour</span></button><img src="icon.png" alt=""><div class="brand"><h1>AI CONTROL CENTER</h1><small id="pageName">Centre de commandement · V12.2</small></div></header>
 <main><p id="appNotice" role="status" hidden></p>
 <section id="settingsPanel" hidden>
 <h2>Réglages — connexion GitHub</h2><p id="settingsStatus" role="status"></p>
@@ -73,27 +80,33 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 <div class="metric">Analyste<strong>Python</strong><small>Qualification commerciale</small></div>
 <div class="metric">Agents IA<strong>Gemini + OpenRouter</strong><small>Contrôle IA</small></div>
 <div class="metric">Validation<strong>Ben</strong><small>Validation humaine</small></div>
-</div><h2 class="subheading">Orchestration universelle</h2><p class="muted">Le mode manuel utilise tes IA habituelles pour quatre étapes : superviseur, exécutant, auditeur et consolidateur.</p><button class="secondary" data-section="spaces">Choisir une mission universelle</button>
+</div><h2 class="subheading">Orchestration universelle</h2><p class="muted">Quatre étapes : superviseur, exécutant, auditeur et consolidateur. Mode manuel ou moteur universel de test.</p><button class="secondary" data-section="spaces">Choisir une mission universelle</button>
 </section>
 <section id="history" hidden>
 <h2>Missions et livrables GitHub</h2><button class="secondary" data-section="universalMissions">Missions universelles (locales)</button>
 <button id="refresh" class="secondary" disabled>Actualiser les résultats</button>
 <div id="runs">Connecte GitHub pour afficher les missions.</div>
 </section>
-<section id="aboutPanel" hidden><h2>Informations</h2><p>AI Control Center — V12 · Lot 1B TEST — base V2.3.3</p><p>Développé par <strong>Benachir Hdadi</strong></p><small>Interface de pilotage des missions IA. Moteur privé GitHub · Gemini + OpenRouter.</small></section><section id="spaces" hidden><h2>Nouvelle mission</h2><p class="muted">Choisis un espace. Les cinq espaces universels utilisent les prompts et réponses manuels du lot 1.</p><div id="chooseSpaces" class="spaceGrid"></div><button class="secondary" data-section="command">Commande rapide Isuzu (GitHub)</button></section><section id="u-workspace" hidden>
+<section id="aboutPanel" hidden><h2>Informations</h2><p>AI Control Center — V12.2 · Universal TEST — base V2.3.3</p><p>Développé par <strong>Benachir Hdadi</strong></p><small>Interface de pilotage des missions IA. Moteur privé GitHub · Gemini + OpenRouter.</small></section><section id="spaces" hidden><h2>Nouvelle mission</h2><p class="muted">Choisis un espace, une mission type ou une directive libre. Le moteur Isuzu historique reste accessible séparément.</p><div id="chooseSpaces" class="spaceGrid"></div><button class="secondary" data-section="command">Commande rapide Isuzu (GitHub)</button></section><section id="u-workspace" hidden>
 
 <h2 id="u-spaceTitle"></h2><p class="muted" id="u-spaceDesc"></p>
 <div class="panel"><h3>Nouvelle mission</h3><form id="u-newMission">
-<label for="u-title">Titre</label><input id="u-title" required maxlength="120" placeholder="Nom de la mission">
+<label for="u-template">Mission type (facultatif)</label><select id="u-template"><option value="">Directive libre</option></select><label for="u-title">Titre</label><input id="u-title" required maxlength="120" placeholder="Nom de la mission">
 <label for="u-objective">Objectif et contraintes</label><textarea id="u-objective" required maxlength="12000" placeholder="Résultat attendu, périmètre, données disponibles..."></textarea>
-<button class="btn primary full" type="submit">Créer la mission</button></form></div>
+<label for="u-sourceFile">Ajouter une source textuelle (TXT, MD, CSV ou JSON)</label><input type="file" id="u-sourceFile" accept=".txt,.md,.csv,.json,text/plain,text/csv,application/json"><p class="muted" id="u-sourceStatus" role="status">Ajout local dans l’objectif. PDF et Excel : utiliser les extraits texte ou CSV.</p><button class="btn primary full" type="submit">Créer la mission</button></form></div>
 <div id="u-isuzuAccess" class="panel" hidden><h3>Moteur Isuzu · GitHub Actions</h3><p class="muted">Collecte OSM, recherche web, audit et livrables existants.</p><button class="btn full" data-section="command">Ouvrir le moteur Isuzu</button><button class="btn full secondary" data-section="htmlImport">Import HTML local</button></div>
 <h3>Missions de cet espace</h3><div id="u-spaceList"></div>
 </section><section id="u-missions" hidden><h2>Toutes les missions</h2><label for="u-filter">Espace</label><select id="u-filter"></select><div id="u-allList"></div></section><section id="u-detail" hidden>
 
 <h2 id="u-detailTitle"></h2><p id="u-detailSpace" class="muted"></p>
 <div class="panel"><label for="u-editTitle">Titre</label><input id="u-editTitle" maxlength="120"><label for="u-editObjective">Objectif et contraintes</label><textarea id="u-editObjective" maxlength="12000"></textarea><label for="u-missionStatus">Statut</label><select id="u-missionStatus"><option value="draft">Brouillon</option><option value="active">En cours</option><option value="done">Validée par Ben</option></select><button id="u-saveMission" class="btn full">Enregistrer la mission</button></div>
-<div class="panel"><h3>Orchestration manuelle</h3><p class="muted">Copie le prompt dans l'IA de ton choix, puis colle le résultat. Les étapes précédentes sont intégrées au prompt suivant. Aucun appel IA depuis cette interface.</p>
+<div class="panel"><h3>Orchestration automatique (test)</h3>
+<p class="muted">Quatre agents texte via OpenRouter gratuit, sans accès web ni actions externes. Dépôt moteur privé distinct et workflow universel activé nécessaires. Les données de la mission sont transmises à GitHub et au fournisseur IA uniquement après accord.</p>
+<label><input type="checkbox" id="u-allowAuto" style="width:auto"> Autoriser une exécution universelle réelle (session)</label>
+<button id="u-runAuto" type="button" class="btn primary full">Lancer les quatre agents</button>
+<button id="u-refreshAuto" type="button" class="secondary">Voir les exécutions et livrables</button><p id="u-autoStatus" role="status" class="status"></p><div id="u-autoRuns"></div>
+<label for="u-importAI">Importer resultat.json (dans le ZIP du livrable GitHub)</label><input id="u-importAI" type="file" accept=".json,application/json">
+</div><div class="panel"><h3>Orchestration manuelle</h3><p class="muted">Copie le prompt dans l'IA de ton choix, puis colle le résultat. Les étapes précédentes sont intégrées au prompt suivant. Le mode manuel ne consomme aucune API.</p>
 <div class="stagebar" id="u-stages"></div>
 <label for="u-prompt">Prompt à transmettre</label><textarea id="u-prompt" readonly rows="7"></textarea><button class="btn primary full" id="u-copyPrompt">Copier le prompt</button>
 <label for="u-result">Résultat de l'agent</label><textarea id="u-result" rows="6" maxlength="50000" placeholder="Colle la réponse ici..."></textarea><label for="u-model">IA utilisée (facultatif)</label><input id="u-model" maxlength="100" placeholder="ChatGPT, Claude, Gemini..."><button class="btn full" id="u-saveResult">Enregistrer le résultat</button><p id="u-stageState" class="status"></p>
@@ -101,7 +114,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 <div class="row"><button class="btn grow" id="u-exportMission">Exporter le rapport Markdown</button><button class="btn danger" id="u-deleteMission">Supprimer</button></div>
 </section><section id="u-settings" hidden>
 <h2>Sauvegardes et accès IA</h2><div class="panel"><h3>Données locales</h3><p>Les missions et réponses restent dans ce navigateur. Elles ne sont pas chiffrées et ne sont pas synchronisées entre appareils. Le navigateur peut les effacer. Exporte une sauvegarde régulièrement.</p><button id="u-backup" class="btn primary full">Exporter la sauvegarde JSON</button><label for="u-restore">Importer une sauvegarde V12</label><input type="file" id="u-restore" accept=".json,application/json"><small>Fusion sans écraser les missions déjà présentes. Aucune clé API ou jeton n'est inclus.</small></div>
-<div class="panel"><h3>Accès aux IA</h3><p>Ouvre tes comptes habituels et colle le prompt généré.</p><div class="row"><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT</a><a href="https://claude.ai/" target="_blank" rel="noopener noreferrer">Claude</a><a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">Gemini</a></div></div><div class="panel"><h3>Périmètre V12 · Lot 1</h3><p>Six espaces, stockage local, coordination manuelle et moteur Isuzu préservé. Analyse native PDF/Excel, finance calculée, recherche autonome universelle et intégration automatisée des agents : lots futurs.</p></div></section></main>
+<div class="panel"><h3>Accès aux IA</h3><p>Ouvre tes comptes habituels et colle le prompt généré.</p><div class="row"><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT</a><a href="https://claude.ai/" target="_blank" rel="noopener noreferrer">Claude</a><a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">Gemini</a></div></div><div class="panel"><h3>Périmètre V12.2 · Universal</h3><p>Six espaces, stockage local, missions types, sources texte et orchestration facultative. Le moteur Isuzu est préservé. Pas de parseur PDF/Excel natif, de recherche web autonome ou de moteur de calcul financier dédié.</p></div></section></main>
 <nav id="bottomNav" aria-label="Navigation principale">
 <button data-section="dashboard"><span aria-hidden="true">⌂</span>Accueil</button>
 <button data-section="spaces"><span aria-hidden="true">⊕</span>Mission</button>
@@ -111,6 +124,10 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 </nav>
 <script>
 "use strict";
+
+// Safari iOS peut ignorer le viewport : bloquer aussi les gestes de pincement.
+for(const event of ["gesturestart","gesturechange"])window.addEventListener(event,e=>{if(e.cancelable)e.preventDefault();},{passive:false});
+window.addEventListener("touchmove",e=>{if(e.touches.length>1&&e.cancelable)e.preventDefault();},{passive:false});
 
 const productionRepo="benachir-svj/AI-Control-Center";
 let repo=productionRepo,base="https://api.github.com/repos/"+repo;
@@ -157,6 +174,25 @@ async function api(path,method="GET",body){
   if(response.status===204)return null;
   return response.json();
 }
+
+const universalWorkflow="universal.yml";
+function universalBackendState(){return {connected,repo,session,allowed:connected&&repo.toLowerCase()!==productionRepo.toLowerCase()};}
+window.accUniversalBackend={
+ state:universalBackendState,
+ async dispatch(inputs){
+  const state=universalBackendState();if(!state.allowed)throw Error("Connecte un moteur privé de test distinct du dépôt Isuzu de production.");
+  await api("/actions/workflows/"+universalWorkflow);
+  if(session!==state.session||repo!==state.repo||!connected)throw Error("Connexion modifiée. Aucun lancement.");
+  await api("/actions/workflows/"+universalWorkflow+"/dispatches","POST",{ref:"main",inputs});
+  return state.repo;
+ },
+ async runs(id){
+  const state=universalBackendState();if(!state.allowed)throw Error("Connecte un moteur privé de test.");
+  const response=await api("/actions/workflows/"+universalWorkflow+"/runs?per_page=100");
+  if(session!==state.session||repo!==state.repo||!connected)throw Error("Connexion modifiée.");
+  return {repo:state.repo,runs:(response.workflow_runs||[]).filter(r=>r.display_title==="Universal "+id&&/^\d+$/.test(String(r.id)))};
+ }
+};
 
 function link(label,url){
   const a=document.createElement("a");
@@ -217,7 +253,7 @@ async function connect(saved=""){
   if(!/^[A-Za-z0-9][A-Za-z0-9-]{0,38}\/[A-Za-z0-9_.-]{1,100}$/.test(chosen)){message("Dépôt GitHub propriétaire/nom invalide.");return;}
   if(connected){message("Déconnecte avant de changer de dépôt.");return;}
   repo=chosen;base="https://api.github.com/repos/"+repo;
-  el("allowLive").checked=false;session++;
+  el("allowLive").checked=false;el("u-allowAuto").checked=false;session++;
   token=saved||el("token").value.trim();
   el("token").value="";
   if(!token){
@@ -256,7 +292,7 @@ const routeScroll=new Map();
 function normalizeRoute(id){id=aliases[id]||id;return Object.prototype.hasOwnProperty.call(routeLabels,id)?id:"dashboard"}
 function displayRoute(id,restore=false,data={}){
   id=normalizeRoute(id);for(const s of document.querySelectorAll("main > section")){s.hidden=s.id!==id;}
-  activeRoute=id;activeData=data||{};el("pageName").textContent=routeLabels[id]+" · V12.1B";
+  activeRoute=id;activeData=data||{};el("pageName").textContent=routeLabels[id]+" · V12.2";
   el("backNav").hidden=id==="dashboard"&&routeDepth===0;
   for(const b of document.querySelectorAll("#bottomNav button")){
     if(b.dataset.section===roots[id])b.setAttribute("aria-current","page");else b.removeAttribute("aria-current");
@@ -292,6 +328,7 @@ el("connect").onclick=()=>connect();
 el("disconnect").onclick=()=>{
   forget();
   el("allowLive").checked=false;
+  el("u-allowAuto").checked=false;
   session++;
   token="";
   clearInterval(timer);
@@ -390,6 +427,14 @@ const SPACES=[
 {id:'docs',name:'Documents',icon:'▤',desc:'PDF, Excel, contrats & rapports',context:'Analyse documentaire : travailler uniquement sur les contenus réellement fournis; distinguer citations, interprétations et lacunes; conserver pages, tableaux et références lorsque disponibles. Demander le fichier dans l’IA externe si nécessaire.'},
 {id:'research',name:'Recherche',icon:'◎',desc:'Sources, produits & fournisseurs',context:'Recherche approfondie : formuler des requêtes, comparer sources primaires et secondaires, dater les faits, relever divergences et limites. Ne déclarer aucune navigation ou vérification non effectuée.'}
 ];
+const TEMPLATES={
+ isuzu:[['Prospection ciblée','Définir cible, zone, critères de qualification, Série N/F, plan terrain et relances. Utiliser uniquement les données et sources autorisées.'],['Pilotage des quatre commerciaux','Analyser les réalisations, pipeline, écarts objectifs et actions hebdomadaires. Ne pas inventer les chiffres manquants.'],['Comparaison TCO','Comparer Isuzu et concurrent pour un usage identique. Indiquer les hypothèses: achat, carburant, entretien, immobilisation, revente et durée.']],
+ market:[['Étude de marché','Définir territoire, période, segmentation, taille, concurrence et opportunités. Séparer données vérifiées et estimations.'],['Veille concurrentielle','Comparer offres, différenciation, prix vérifiés, risques et signaux à suivre. Indiquer les sources et dates disponibles.'],['Détection d’opportunités','Évaluer les segments, critères d’attractivité, risques et plan de validation.']],
+ finance:[['Business plan','Structurer revenus, coûts, investissement, financement, trésorerie et seuil de rentabilité. Identifier les données manquantes.'],['Analyse ROI','Calculer sur hypothèses explicites: investissement, gains, flux, durée, ROI et délai de retour. Ajouter scénario prudent, central, optimiste.'],['Analyse de rentabilité','Distinguer marge, coût fixe/variable, point mort, trésorerie et sensibilités.']],
+ dev:[['Audit d’application','Examiner le code fourni, architecture, sécurité, navigation, UX mobile, risques, corrections et tests reproductibles.'],['Créer une application','Définir périmètre, parcours, modèle de données, plan d’implémentation, sécurité, tests et livraison.'],['Diagnostiquer un bug','Partir des symptômes, environnement, reproduction, hypothèses, correction et non-régression.']],
+ docs:[['Analyse de document','Identifier parties, résumé, faits, chiffres, obligations, incohérences, pages/extraits fournis et questions en suspens.'],['Rapport de synthèse','Consolider uniquement les données fournies en un rapport structuré, avec preuves et décisions attendues.'],['Analyse de tableau','Définir colonnes, unités, contrôles, tendances, anomalies et limites. Ne pas inventer de lignes.']],
+ research:[['Recherche approfondie','Formuler questions, sources primaires à consulter, critères de comparaison, preuves déjà fournies et lacunes.'],['Sourcing fournisseurs','Définir critères, références, compatibilité, marché, coûts vérifiés et processus de qualification.'],['Comparatif de produits','Comparer spécifications, prix disponibles, usages, avantages, risques et sources. Identifier les inconnues.']]
+};
 const STAGES=[{id:'plan',name:'Superviseur',instruction:'Définis un plan d’action concret, les données nécessaires, les critères de réussite et les risques.'},{id:'execute',name:'Exécutant',instruction:'Exécute le plan avec les informations accessibles. Produis un livrable exploitable. Signale les éléments indisponibles.'},{id:'audit',name:'Auditeur',instruction:'Audite indépendamment le résultat. Liste les erreurs, incohérences, preuves manquantes et corrections. Ne suppose pas que les résultats précédents sont vrais.'},{id:'final',name:'Consolidateur',instruction:'Produis le livrable consolidé en appliquant les corrections. Indique les réserves et les points à valider humainement.'}];
 const KEY='acc-v12-test-missions-v1',FORMAT='ACC_V12_TEST_BACKUP_V1';
 const statusLabels={draft:'Brouillon',active:'En cours',done:'Validée par Ben'};
@@ -409,7 +454,10 @@ function updated(m){m.updated=new Date().toISOString()}
 function sorted(list){return [...list].sort((a,b)=>b.updated.localeCompare(a.updated))}
 function listInto(id,list){const box=$(id);box.replaceChildren();if(!list.length){box.append(node('p','Aucune mission pour le moment.','muted'));return}for(const m of sorted(list)){const card=node('div',undefined,'entry');const b=node('button');b.type='button';b.append(node('strong',m.title),node('small',getSpace(m.space).name+' · '+statusLabels[m.status]+' · '+new Date(m.updated).toLocaleDateString('fr-FR')));b.onclick=()=>openMission(m.id,id==='spaceList'?'workspace':'missions');card.append(b);box.append(card)}}
 function renderHome(){for(const grid of [el('dashboardSpaces'),el('chooseSpaces')]){grid.replaceChildren();for(const s of SPACES){const b=node('button',undefined,'spaceTile');b.type='button';b.append(node('span',s.icon,'glyph'),node('strong',s.name),node('small',s.desc),node('small',missions.filter(m=>m.space===s.id).length+' mission(s)','count'));b.onclick=()=>{if(window.accRoute()==='u-workspace'&&window.accHasUnsaved?.()&&!confirm('Conserver le brouillon et changer d’espace ?'))return;go('workspace',{space:s.id})};grid.append(b)}}}
-function renderSpace(){const s=getSpace(space);$('spaceTitle').textContent=s.name;$('spaceDesc').textContent=s.desc;$('isuzuAccess').hidden=space!=='isuzu';listInto('spaceList',missions.filter(m=>m.space===space))}
+function renderSpace(){$('sourceStatus').textContent='Ajout local dans l’objectif. PDF et Excel : utiliser les extraits texte ou CSV.';const s=getSpace(space);$('spaceTitle').textContent=s.name;$('spaceDesc').textContent=s.desc;$('isuzuAccess').hidden=space!=='isuzu';$('template').replaceChildren(new Option('Directive libre',''),...TEMPLATES[space].map(([name],i)=>new Option(name,String(i))));$('template').value='';listInto('spaceList',missions.filter(m=>m.space===space))}
+$('template').onchange=()=>{const i=$('template').value;if(i==='')return;const t=TEMPLATES[space][Number(i)];if(!t)return;if(($('title').value||$('objective').value)&&!confirm('Remplacer le brouillon par cette mission type ?')){$('template').value='';return;}$('title').value=t[0];$('objective').value=t[1];};
+$('sourceFile').onchange=async e=>{const f=e.target.files[0],originalSpace=space;if(!f)return;try{if(!/\.(txt|md|csv|json)$/i.test(f.name)||f.size>48000)throw Error('Format texte uniquement, maximum 48 Ko.');const text=await f.text();if(window.accRoute()!=='u-workspace'||space!==originalSpace)throw Error('Espace modifié ; fichier non ajouté.');if(text.includes('\u0000'))throw Error('Fichier non textuel.');const full=$('objective').value+'\n\nSOURCE FOURNIE : '+f.name+'\n'+text;if(full.length>12000)throw Error('Objectif limité à 12 000 caractères ; ajoute un extrait plus court.');$('objective').value=full;$('sourceStatus').textContent='Source ajoutée localement. Aucun envoi.';}catch(e){$('sourceStatus').textContent=e.message;}finally{e.target.value='';}};
+
 function renderAll(){const f=$('filter').value;listInto('allList',missions.filter(m=>!f||m.space===f))}
 function go(page,data={}){return window.accGo(({home:'dashboard',workspace:'u-workspace',missions:'u-missions',detail:'u-detail',github:'command',settings:'u-settings'})[page]||page,{data})}
 const workspaceDrafts=new Map(),detailDrafts=new Map(),stageDrafts=new Map();
@@ -418,7 +466,7 @@ window.accUniversalRender=(id,data={})=>{
  if(id==='dashboard'||id==='spaces')renderHome();
  if(id==='u-workspace'){space=getSpace(data.space)?data.space:'isuzu';const d=workspaceDrafts.get(space);$('title').value=d?.title||'';$('objective').value=d?.objective||'';renderSpace()}
  if(id==='u-missions')renderAll();
- if(id==='u-detail'){const m=missions.find(x=>x.id===data.mission);if(!m){window.accGo('u-missions',{replace:true,force:true});return}current=m.id;back=data.origin||'missions';const d=detailDrafts.get(current);stage=d?.stage||0;$('detailTitle').textContent=m.title;$('detailSpace').textContent=getSpace(m.space).name;$('editTitle').value=d?.title??m.title;$('editObjective').value=d?.objective??m.objective;$('missionStatus').value=d?.status??m.status;renderStage()}
+ if(id==='u-detail'){const m=missions.find(x=>x.id===data.mission);if(!m){window.accGo('u-missions',{replace:true,force:true});return}current=m.id;back=data.origin||'missions';const d=detailDrafts.get(current);stage=d?.stage||0;$('detailTitle').textContent=m.title;$('detailSpace').textContent=getSpace(m.space).name;$('editTitle').value=d?.title??m.title;$('editObjective').value=d?.objective??m.objective;$('missionStatus').value=d?.status??m.status;renderStage();renderAutoPanel(m)}
 };
 window.accHasUnsaved=()=>{if(window.accRoute()==='u-workspace')return !!($('title').value.trim()||$('objective').value.trim());if(window.accRoute()==='command')return !!el('mission').value.trim();if(window.accRoute()!=='u-detail')return false;const m=getCurrent();if(!m)return false;const r=m.results[STAGES[stage].id];return $('editTitle').value!==m.title||$('editObjective').value!==m.objective||$('missionStatus').value!==m.status||$('result').value!==(r?.text||'')||$('model').value!==(r?.model||'')};
 $('filter').append(new Option('Tous les espaces',''),...SPACES.map(s=>new Option(s.name,s.id)));$('filter').onchange=renderAll;
@@ -435,6 +483,45 @@ $('exportMission').onclick=()=>{const m=getCurrent();if(!m)return;const md=['# '
 $('deleteMission').onclick=()=>{const m=getCurrent();if(!m||!confirm('Supprimer définitivement cette mission locale ?'))return;missions=missions.filter(x=>x.id!==m.id);detailDrafts.delete(m.id);current=null;saved('Mission supprimée.');window.accGo(back==='workspace'?'u-workspace':'u-missions',{replace:true,force:true,data:{space:m.space}})};
 $('backup').onclick=()=>download('ACC-V12-sauvegarde-'+new Date().toISOString().slice(0,10)+'.json',JSON.stringify({format:FORMAT,missions},null,2),'application/json');
 $('restore').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{if(f.size>20*1024*1024)throw Error('Sauvegarde supérieure à 20 Mo.');const data=JSON.parse(await f.text());if(data.format!==FORMAT)throw Error('Format V12 attendu.');const incoming=validateList(data.missions);const ids=new Set(missions.map(m=>m.id));const add=incoming.filter(m=>!ids.has(m.id));if(missions.length+add.length>1000)throw Error('Limite de 1 000 missions dépassée.');if(!confirm('Importer '+add.length+' mission(s), sans écraser les '+(incoming.length-add.length)+' déjà présentes ?'))return;missions.push(...add);saved(add.length+' mission(s) importée(s).')}catch(err){say(err.message)}finally{e.target.value=''}};
+
+const autoState=new Map();let autoBusy=false;
+function renderAutoPanel(m){$('autoRuns').replaceChildren();$('allowAuto').checked=false;$('autoStatus').textContent=autoState.get(m.id)||'Moteur universel facultatif : configure le dépôt privé de test et active ENABLE_UNIVERSAL_TEST.';$('runAuto').disabled=autoBusy;}
+function autoNotice(id,text){autoState.set(id,text);if(getCurrent()?.id===id&&window.accRoute()==='u-detail')$('autoStatus').textContent=text;}
+$('runAuto').onclick=async()=>{
+ const m=getCurrent();if(!m||autoBusy)return;
+ if(!$('allowAuto').checked){autoNotice(m.id,'Coche l’autorisation de lancement.');return;}
+ if(window.accHasUnsaved()){autoNotice(m.id,'Enregistre les modifications de la mission avant le lancement.');return;}
+ const state=window.accUniversalBackend.state();if(!state.allowed){autoNotice(m.id,'Connecte un dépôt privé de test différent du moteur de production.');return;}
+ if(!confirm('Envoyer cette mission et ses sources textuelles à GitHub et à OpenRouter pour 4 appels IA gratuits au maximum ? Aucun accès web. Dépôt : '+state.repo))return;
+ const id=m.id, inputs={mission_id:m.id,space:m.space,title:m.title,objective:m.objective};
+ autoBusy=true;$('runAuto').disabled=true;$('allowAuto').checked=false;autoNotice(id,'Envoi de la mission…');
+ try{await window.accUniversalBackend.dispatch(inputs);autoNotice(id,'Mission acceptée par GitHub. Consulte les exécutions : un workflow désactivé ou sans clé peut être ignoré ou échouer.');}
+ catch(e){autoNotice(id,e.message);}finally{autoBusy=false;$('runAuto').disabled=false;}
+};
+$('refreshAuto').onclick=async()=>{
+ const m=getCurrent();if(!m)return;const id=m.id,button=$('refreshAuto');button.disabled=true;$('autoRuns').replaceChildren();
+ try{const d=await window.accUniversalBackend.runs(id);if(getCurrent()?.id!==id||window.accRoute()!=='u-detail')return;
+ const box=$('autoRuns');if(!d.runs.length)box.append(node('p','Aucune exécution trouvée parmi les 100 plus récentes.','muted'));
+ for(const r of d.runs){const item=node('div',undefined,'entry');item.append(node('strong',(r.conclusion||r.status||'inconnu')+' · #'+r.run_number),node('small',new Date(r.created_at).toLocaleString('fr-FR')));const a=node('a','Ouvrir le run et télécharger ACC-Universal-Result');a.href='https://github.com/'+d.repo+'/actions/runs/'+r.id;a.target='_blank';a.rel='noopener noreferrer';item.append(a);box.append(item);}
+ }catch(e){autoNotice(id,e.message);}finally{button.disabled=false;}
+};
+$('importAI').onchange=async e=>{
+ const f=e.target.files[0],m=getCurrent();if(!f||!m)return;
+ try{
+ if(f.size>1000000)throw Error('Fichier de résultat trop volumineux.');
+ if(window.accHasUnsaved())throw Error('Enregistre tes modifications avant l’import.');
+ const d=JSON.parse(await f.text());
+ if(getCurrent()?.id!==m.id||window.accRoute()!=='u-detail')throw Error('Mission modifiée ; import annulé.');
+ if(d.format!=='ACC_UNIVERSAL_RESULT_V1'||d.mission_id!==m.id||d.space!==m.space||d.title!==m.title||d.objective!==m.objective||!['complete','incomplete'].includes(d.status)||!d.results||typeof d.results!=='object'||Array.isArray(d.results))throw Error('Ce résultat ne correspond pas à la mission enregistrée.');
+ const keys=Object.keys(d.results);
+ if(!keys.length||!keys.every(k=>STAGES.some(s=>s.id===k)&&validText(d.results[k]?.text,50000)&&d.results[k].text.trim()&&validText(d.results[k]?.model,100)))throw Error('Étapes invalides ou absentes.');
+ const add=keys.filter(k=>!m.results[k]?.text);
+ if(!add.length){autoNotice(m.id,'Aucune nouvelle étape ; tes résultats existants sont conservés.');return;}
+ if(!confirm('Importer '+add.length+' étape(s) sans écraser les résultats existants ? Valide manuellement le rapport.'))return;
+ for(const k of add){m.results[k]={text:d.results[k].text,model:d.results[k].model};stageDrafts.delete(m.id+':'+STAGES.findIndex(x=>x.id===k));}
+ if(m.status==='draft')m.status='active';$('missionStatus').value=m.status;updated(m);saved('Étapes importées.');renderStage();autoNotice(m.id,(d.status==='complete'?'Moteur terminé. ':'Moteur incomplet. ')+add.length+' résultat(s) importé(s), validation humaine requise.');
+ }catch(err){autoNotice(m.id,err.message);}finally{e.target.value='';}
+};
 
 renderHome();window.accUniversalRender(window.accRoute(),window.accRouteData());
 
