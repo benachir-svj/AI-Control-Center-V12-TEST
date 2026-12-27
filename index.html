@@ -12,12 +12,12 @@
 <style>
 *{box-sizing:border-box} :root{color-scheme:dark;--bg:#10141c;--panel:#191f2a;--line:#303846;--muted:#a5afbf;--accent:#e8b879}body{margin:0;background:var(--bg);color:#f1f3f7;font:15px -apple-system,BlinkMacSystemFont,system-ui,sans-serif}header{position:sticky;top:0;z-index:2;background:var(--bg);padding:calc(14px + env(safe-area-inset-top)) 20px 14px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:13px}header img{width:40px;height:40px;border-radius:11px}h1{font-size:18px;letter-spacing:.02em;margin:0}small{color:var(--muted);line-height:1.5}header .brand{flex:1}main{max-width:920px;margin:auto;padding:22px 16px calc(24px + env(safe-area-inset-bottom))}section{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:16px}h2{font-size:17px;margin:0 0 16px;letter-spacing:.01em}input,select,textarea,button{width:100%;padding:13px;border-radius:11px;font:inherit;margin:6px 0}input,select,textarea{background:var(--bg);color:#fff;border:1px solid var(--line);font-size:16px}button{background:var(--accent);color:#21180d;border:0;cursor:pointer;font-weight:650}button:disabled{opacity:.45;cursor:not-allowed}.secondary{background:#293240;color:#f1f3f7}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.metric{padding:14px;background:var(--bg);border:1px solid #282f3b;border-radius:12px;color:var(--muted);font-size:13px}.metric strong{display:block;font-size:18px;margin-top:8px;color:#f1f3f7;overflow-wrap:anywhere}.run{padding:14px 0;border-bottom:1px solid var(--line)}a{color:var(--accent)}#message{white-space:pre-wrap;overflow-wrap:anywhere;color:var(--muted)}label{display:block;margin-top:10px;color:var(--muted)}[hidden]{display:none!important}.menuButton{width:44px;height:44px;background:transparent;color:#fff;border:1px solid var(--line);padding:10px;display:grid;place-items:center}.menuButton svg{width:23px;height:23px}#shade{position:fixed;inset:0;background:#0009;z-index:4}#drawer{position:fixed;top:0;bottom:0;left:0;width:min(84vw,320px);background:var(--panel);z-index:5;padding:calc(20px + env(safe-area-inset-top)) 18px calc(20px + env(safe-area-inset-bottom));display:flex;flex-direction:column;box-shadow:12px 0 40px #0005}.drawerTitle{display:flex;align-items:center;gap:12px;margin-bottom:24px}.drawerTitle img{width:46px;border-radius:12px}.drawerTitle button{margin-left:auto;width:36px;padding:8px;background:transparent;color:white;font-size:22px}.navitem{text-align:left;background:transparent;color:#f1f3f7;border-bottom:1px solid var(--line);border-radius:0;padding:16px 8px}.navitem:hover,.navitem:focus-visible{background:#293240}.drawerFooter{margin-top:auto;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:13px;line-height:1.7}.eyebrow{color:var(--accent);font-size:11px;letter-spacing:.15em;text-transform:uppercase;margin-bottom:7px}section{scroll-margin-top:110px}@media(max-width:480px){section{padding:16px}main{padding:16px 12px}h1{font-size:16px}}
 
-/* V12.4 shell: only one main section visible; safe-area-aware fixed tabs. */
+/* V12.5 shell: only one main section visible; safe-area-aware fixed tabs. */
 header{padding:calc(10px + env(safe-area-inset-top)) 12px 10px;gap:8px;min-height:62px}
 header img{width:36px;height:36px;flex:none}header .brand{min-width:0}header h1{font-size:clamp(13px,3.7vw,18px);white-space:nowrap}header small{font-size:11px;display:block;overflow-wrap:anywhere}
 .backNav{width:auto;min-width:44px;min-height:44px;color:var(--accent);background:transparent;border:1px solid var(--line);font-size:20px;padding:5px 8px;margin:0;flex:none}.backNav span{font-size:12px;vertical-align:middle}
 main{padding:16px 14px calc(95px + env(safe-area-inset-bottom));min-height:65vh}main>section{margin:0;scroll-margin-top:0}section[hidden]{display:none!important}
-#bottomNav{position:fixed;z-index:3;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;padding:6px 7px calc(7px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line)}
+#bottomNav{position:fixed;z-index:3;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;padding:6px 7px calc(7px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line)}
 #bottomNav button{background:transparent;color:var(--muted);font-weight:600;font-size:11px;padding:5px 0;margin:0;min-height:51px;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}#bottomNav button span{font-size:23px;line-height:1}#bottomNav button[aria-current=page]{background:#302a25;color:var(--accent)}
 #appNotice{font-size:13px;color:var(--accent);overflow-wrap:anywhere;margin:0 0 12px;padding:9px;background:#1e232c;border-radius:8px}
 .subheading{margin:20px 0 9px}.spaceGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.spaceTile{display:flex;flex-direction:column;gap:5px;min-height:110px;text-align:left;justify-content:space-between;background:var(--bg);border:1px solid var(--line);color:#f1f3f7;padding:12px;margin:0}.spaceTile strong{font-size:14px;line-height:1.25}.spaceTile small{font-size:11px;line-height:1.25}.spaceTile .glyph{font-size:21px;color:var(--accent)}.spaceTile .count{color:var(--accent)}
@@ -44,10 +44,29 @@ button,a,input,select,textarea,summary,label{touch-action:manipulation}
 .agentResult summary{cursor:pointer;font-weight:650}
 .agentResult pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0;color:#f1f3f7}
 #u-resultsCount{margin:5px 0 12px}
+
+.richReport{font-size:15px;line-height:1.65;overflow-wrap:anywhere;color:#e8ebf1}
+.richReport h2,.richReport h3,.richReport h4{margin:1.1em 0 .55em;color:#f2f4f7;line-height:1.3}
+.richReport h2{font-size:20px}.richReport h3{font-size:17px}.richReport h4{font-size:16px}
+.richReport p{margin:.65em 0;white-space:pre-line}.richReport ul,.richReport ol{padding-left:1.5em;margin:.7em 0}.richReport li{margin:.35em 0}
+.richReport hr{border:0;border-top:1px solid var(--line);margin:1.2em 0}.richReport blockquote{margin:.75em 0;padding:.45em .8em;border-left:3px solid var(--accent);background:#10141c}
+.richReport code{font-family:ui-monospace,monospace;background:#10141c;border-radius:4px;padding:2px 4px;white-space:pre-wrap;overflow-wrap:anywhere}
+.richReport pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:none;margin:.7em 0;background:#10141c;padding:10px;border-radius:8px}
+.richReport math{font-size:1.12em;color:inherit;max-width:100%;overflow-wrap:anywhere}.richReport math[display=block]{overflow-x:auto;padding:.6em 0}
+.reportTable{overflow-x:auto;margin:.8em 0;border:1px solid var(--line);border-radius:8px}.reportTable table{border-collapse:collapse;width:100%;font-size:14px}.reportTable td,.reportTable th{padding:9px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;min-width:72px}.reportTable th{background:#293240;color:#fff}.reportTable tr:last-child td{border-bottom:0}
+.finalReport{border:1px solid #76603e;border-radius:14px;padding:15px;background:#141923;margin:12px 0 18px}.finalReport>h3{color:var(--accent);font-size:19px}.agentResult .richReport{margin-top:10px}
+.progressTrack{height:6px;border-radius:8px;background:#303846;overflow:hidden;margin:9px 0}.progressTrack>div{height:100%;background:var(--accent);transition:width .2s}
+.stepList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:9px 0 13px}.stepList span{font-size:12px;padding:8px;border:1px solid var(--line);border-radius:8px;color:var(--muted)}.stepList span[data-done=true]{color:#86d9a4;border-color:#3e7350}
+#printReport{display:none}
+@media print{@page{size:A4;margin:15mm}body{background:white!important;color:#151515!important;display:block!important}body>*{display:none!important}body>#printReport{display:block!important;position:static!important;max-width:none!important;padding:0!important;background:white!important;color:#151515!important}#printReport .richReport,#printReport .richReport h2,#printReport .richReport h3,#printReport .richReport h4{color:#151515!important}#printReport .richReport{font-size:11pt}#printReport .richReport code,#printReport .richReport pre,#printReport .richReport blockquote,#printReport .reportTable th{background:#f2f2f2!important;color:#151515!important}#printReport .reportTable{overflow:visible;border:1px solid #b8b8b8}#printReport .reportTable td,#printReport .reportTable th{border-color:#b8b8b8;min-width:0}#printReport table{table-layout:fixed;overflow-wrap:anywhere}#printReport h1,#printReport h2,#printReport h3,#printReport h4{break-after:avoid}#printReport tr{break-inside:avoid}#printReport .richReport math{font-size:1em}#printReport small{color:#444!important}}
+
+.dashboardConnection{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--bg);border:1px solid var(--line);padding:14px;border-radius:12px;margin:0 0 14px}.dashboardConnection strong{color:var(--accent);font-size:15px}.dashboardStats .metric strong{font-size:30px;color:var(--accent)}.dashboardStats .metric{min-height:100px}
+.filterRow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.filterRow>div{min-width:0}
+.missionCard{margin:10px 0;padding:12px;background:var(--bg);border:1px solid var(--line);border-radius:12px}.missionCard .missionLink{display:flex;flex-direction:column;align-items:flex-start;gap:8px;text-align:left;background:transparent;color:#f1f3f7;padding:3px 0;margin:0}.missionCard .missionLink strong{font-size:17px;overflow-wrap:anywhere;white-space:normal}.missionCard .missionLink small{font-weight:400}.missionBadge{font-size:12px;font-weight:650;padding:5px 9px;background:#293240;color:#bfcbda;border-radius:20px}.missionBadge[data-state=done]{color:#8cdda8;background:#1b3728}.missionBadge[data-state=failed]{color:#ff9b9b;background:#452626}.missionBadge[data-state=running]{color:#e8b879;background:#352d23}.missionActions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;border-top:1px solid var(--line);margin-top:10px;padding-top:8px}.missionActions button{font-size:12px!important;padding:10px 4px;min-height:44px;margin:0;white-space:normal}#u-legacyRuns{margin-top:18px}
 </style>
 </head>
 <body>
-<header><button id="backNav" class="backNav" type="button" aria-label="Retour à la page précédente" hidden>‹ <span>Retour</span></button><img src="icon.png" alt=""><div class="brand"><h1>AI CONTROL CENTER</h1><small id="pageName">Centre de commandement · V12.4</small></div></header>
+<header><button id="backNav" class="backNav" type="button" aria-label="Retour à la page précédente" hidden>‹ <span>Retour</span></button><img src="icon.png" alt=""><div class="brand"><h1>AI CONTROL CENTER</h1><small id="pageName">Centre de commandement · V12.5</small></div></header>
 <main><p id="appNotice" role="status" hidden></p>
 <section id="settingsPanel" hidden>
 <h2>Réglages — connexion GitHub</h2><p id="settingsStatus" role="status"></p>
@@ -59,15 +78,14 @@ button,a,input,select,textarea,summary,label{touch-action:manipulation}
 </section>
 <section id="dashboard">
 <h2>Tableau de bord</h2>
-<div class="grid">
-<div class="metric">Connexion<strong id="connection">Hors ligne</strong></div>
-<div class="metric">Moteur<strong>Selon branche</strong></div>
-<div class="metric">Dernière mission<strong id="last">—</strong></div>
-<div class="metric">Budget cible<strong>0 $</strong></div>
-</div>
-<button data-section="spaces">Nouvelle mission</button>
-<h2 class="subheading">Espaces de travail</h2><div id="dashboardSpaces" class="spaceGrid"></div>
-<div class="quickLinks"><button class="secondary" data-section="htmlImport">Import HTML local</button><button class="secondary" data-section="universalMissions">Missions universelles</button></div>
+<div class="dashboardConnection"><span class="muted">Connexion GitHub</span><strong id="connection">Hors ligne</strong></div>
+<div class="grid dashboardStats">
+<div class="metric">En attente<strong id="u-statWaiting">0</strong></div>
+<div class="metric">En cours<strong id="u-statRunning">0</strong></div>
+<div class="metric">Terminées<strong id="u-statDone">0</strong></div>
+<div class="metric">En échec<strong id="u-statFailed">0</strong></div>
+</div><p class="muted" id="u-overviewStatus">Missions universelles locales · derniers états connus.</p>
+<h2 class="subheading">Activité récente</h2><div id="u-recentList"></div>
 </section>
 <section id="command" hidden>
 <h2>Mission Isuzu · moteur GitHub</h2><p class="muted">Les commandes utilisent le moteur GitHub connecté. En version de test, privilégie un dépôt privé distinct.</p>
@@ -84,21 +102,7 @@ button,a,input,select,textarea,summary,label{touch-action:manipulation}
 <label><input id="allowLive" type="checkbox" style="width:auto"> Autoriser une exécution réelle sur le dépôt moteur connecté (session uniquement)</label><button id="launch" disabled>Lancer la mission</button>
 <p id="message" role="status"></p>
 </section>
-<section id="htmlImport" hidden><h2>Import HTML local</h2><small>Fiches entreprises enregistrées et autorisées à la réutilisation. Aucun transfert réseau. Qualification indicative, à confirmer.</small><label for="htmlFiles">Fichiers HTML (sélection multiple)</label><input id="htmlFiles" type="file" accept=".html,.htm" multiple><button id="htmlRead" type="button">Analyser les fiches</button><p id="htmlStatus" role="status"></p><div id="htmlPreview"></div><label><input id="htmlRights" type="checkbox" style="width:auto"> Je confirme disposer des droits de réutilisation des données sélectionnées.</label><button id="htmlCsv" disabled type="button">Exporter vers Field Prospecting (CSV)</button><button id="htmlExport" disabled type="button">Exporter ZIP pour validation RC10</button></section><section id="agents" hidden>
-<h2>Agents IA</h2>
-<div class="grid">
-<div class="metric">Collecteur<strong>OSM</strong><small>Recherche de données</small></div>
-<div class="metric">Analyste<strong>Python</strong><small>Qualification commerciale</small></div>
-<div class="metric">Agents IA<strong>Gemini + OpenRouter</strong><small>Contrôle IA</small></div>
-<div class="metric">Validation<strong>Ben</strong><small>Validation humaine</small></div>
-</div><h2 class="subheading">Orchestration universelle</h2><p class="muted">Quatre agents travaillent automatiquement : superviseur, exécutant, auditeur et consolidateur.</p><button class="secondary" data-section="spaces">Choisir une mission universelle</button>
-</section>
-<section id="history" hidden>
-<h2>Missions et livrables GitHub</h2><button class="secondary" data-section="universalMissions">Missions universelles (locales)</button>
-<button id="refresh" class="secondary" disabled>Actualiser les résultats</button>
-<div id="runs">Connecte GitHub pour afficher les missions.</div>
-</section>
-<section id="aboutPanel" hidden><h2>Informations</h2><p>AI Control Center — V12.4 · Universal TEST — base V2.3.3</p><p>Développé par <strong>Benachir Hdadi</strong></p><small>Interface de pilotage des missions IA. Moteur privé GitHub · Gemini + OpenRouter.</small></section><section id="spaces" hidden><h2>Nouvelle mission</h2><p class="muted">Choisis un espace, une mission type ou une directive libre. Le moteur Isuzu historique reste accessible séparément.</p><div id="chooseSpaces" class="spaceGrid"></div><button class="secondary" data-section="command">Commande rapide Isuzu (GitHub)</button></section><section id="u-workspace" hidden>
+<section id="htmlImport" hidden><h2>Import HTML local</h2><small>Fiches entreprises enregistrées et autorisées à la réutilisation. Aucun transfert réseau. Qualification indicative, à confirmer.</small><label for="htmlFiles">Fichiers HTML (sélection multiple)</label><input id="htmlFiles" type="file" accept=".html,.htm" multiple><button id="htmlRead" type="button">Analyser les fiches</button><p id="htmlStatus" role="status"></p><div id="htmlPreview"></div><label><input id="htmlRights" type="checkbox" style="width:auto"> Je confirme disposer des droits de réutilisation des données sélectionnées.</label><button id="htmlCsv" disabled type="button">Exporter vers Field Prospecting (CSV)</button><button id="htmlExport" disabled type="button">Exporter ZIP pour validation RC10</button></section><section id="aboutPanel" hidden><h2>Informations</h2><p>AI Control Center — V12.5 · Universal TEST — base V2.3.3</p><p>Développé par <strong>Benachir Hdadi</strong></p><small>Interface de pilotage des missions IA. Moteur privé GitHub · Gemini + OpenRouter.</small></section><section id="spaces" hidden><h2>Nouvelle mission</h2><p class="muted">Choisis un espace, une mission type ou une directive libre. Le moteur Isuzu historique reste accessible séparément.</p><div id="chooseSpaces" class="spaceGrid"></div><button class="secondary" data-section="command">Commande rapide Isuzu (GitHub)</button></section><section id="u-workspace" hidden>
 
 <h2 id="u-spaceTitle"></h2><p class="muted" id="u-spaceDesc"></p>
 <div class="panel"><h3>Nouvelle mission</h3><form id="u-newMission">
@@ -107,7 +111,7 @@ button,a,input,select,textarea,summary,label{touch-action:manipulation}
 <label for="u-sourceFile">Ajouter une source textuelle (TXT, MD, CSV ou JSON)</label><input type="file" id="u-sourceFile" accept=".txt,.md,.csv,.json,text/plain,text/csv,application/json"><p class="muted" id="u-sourceStatus" role="status">Ajout local dans l’objectif. PDF et Excel : utiliser les extraits texte ou CSV.</p><button class="btn primary full" type="submit">Créer la mission</button></form></div>
 <div id="u-isuzuAccess" class="panel" hidden><h3>Moteur Isuzu · GitHub Actions</h3><p class="muted">Collecte OSM, recherche web, audit et livrables existants.</p><button class="btn full" data-section="command">Ouvrir le moteur Isuzu</button><button class="btn full secondary" data-section="htmlImport">Import HTML local</button></div>
 <h3>Missions de cet espace</h3><div id="u-spaceList"></div>
-</section><section id="u-missions" hidden><h2>Toutes les missions</h2><label for="u-filter">Espace</label><select id="u-filter"></select><div id="u-allList"></div></section><section id="u-detail" hidden>
+</section><section id="u-missions" hidden><h2>Mes missions</h2><label for="u-search">Rechercher</label><input id="u-search" type="search" placeholder="Titre ou objectif"><div class="filterRow"><div><label for="u-filter">Espace</label><select id="u-filter"></select></div><div><label for="u-statusFilter">Statut</label><select id="u-statusFilter"><option value="">Tous les statuts</option><option value="waiting">En attente</option><option value="running">En cours</option><option value="done">Terminées</option><option value="failed">En échec</option></select></div></div><div id="u-allList"></div><details id="u-legacyRuns" class="panel"><summary>Missions Isuzu historiques · GitHub</summary><div id="runs">Connecte GitHub pour afficher les missions Isuzu.</div></details></section><section id="u-detail" hidden>
 
 <h2 id="u-detailTitle"></h2><p id="u-detailSpace" class="muted"></p>
 <div class="panel" id="u-autoPanel">
@@ -123,21 +127,21 @@ button,a,input,select,textarea,summary,label{touch-action:manipulation}
 <label for="u-importAI">ZIP du livrable ou resultat.json</label><input id="u-importAI" type="file" accept=".zip,.json,application/zip,application/json">
 </details>
 </div><div class="panel" id="u-resultsPanel">
-<h3>Résultats des agents</h3><p id="u-resultsCount" class="muted"></p>
+<h3>Rapport et suivi</h3><p id="u-resultsCount" class="muted"></p><div class="progressTrack" role="progressbar" aria-label="Résultats récupérés" aria-valuemin="0" aria-valuemax="4" id="u-progress"><div id="u-progressFill"></div></div><div class="stepList" id="u-progressSteps"></div><small>Étapes confirmées par le livrable GitHub. Le compteur ne simule pas la progression pendant le calcul.</small>
 <div id="u-readResults"></div>
 </div>
 <details class="panel" id="u-editPanel"><summary>Modifier la mission</summary><label for="u-editTitle">Titre</label><input id="u-editTitle" maxlength="120"><label for="u-editObjective">Objectif et contraintes</label><textarea id="u-editObjective" maxlength="12000"></textarea><label for="u-missionStatus">Statut</label><select id="u-missionStatus"><option value="draft">Brouillon</option><option value="active">En cours</option><option value="done">Validée par Ben</option></select><button id="u-saveMission" class="btn full">Enregistrer la mission</button></details>
-<div class="row"><button class="btn grow" id="u-exportMission">Exporter le rapport Markdown</button><button class="btn danger" id="u-deleteMission">Supprimer</button></div>
+<button class="btn primary full" id="u-exportPDF" disabled>Exporter le rapport PDF</button><small>Sur iPhone, utilise le menu d’impression pour enregistrer ou partager le PDF.</small><div class="row"><button class="btn grow" id="u-exportMission">Exporter le rapport Markdown</button><button class="btn danger" id="u-deleteMission">Supprimer</button></div>
 </section><section id="u-settings" hidden>
-<h2>Sauvegardes</h2><div class="panel"><h3>Données locales</h3><p>Les missions et réponses restent dans ce navigateur. Elles ne sont pas chiffrées et ne sont pas synchronisées entre appareils. Le navigateur peut les effacer. Exporte une sauvegarde régulièrement.</p><button id="u-backup" class="btn primary full">Exporter la sauvegarde JSON</button><label for="u-restore">Importer une sauvegarde V12</label><input type="file" id="u-restore" accept=".json,application/json"><small>Fusion sans écraser les missions déjà présentes. Aucune clé API ou jeton n'est inclus.</small></div>
-<div class="panel"><h3>Périmètre V12.4 · Universal</h3><p>Six espaces, stockage local, missions types, sources texte et orchestration automatique. Le moteur Isuzu est préservé. Pas de parseur PDF/Excel natif, de recherche web autonome ou de moteur de calcul financier dédié.</p></div></section></main>
+<h2>Sauvegardes</h2><div class="panel"><h3>Données locales</h3><p>Les missions et réponses restent dans ce navigateur. Elles ne sont pas chiffrées et ne sont pas synchronisées entre appareils. Le navigateur peut les effacer. Exporte une sauvegarde régulièrement.</p><button id="u-backup" class="btn primary full">Exporter la sauvegarde JSON</button><label for="u-restore">Importer une sauvegarde V12</label><input type="file" id="u-restore" accept=".json,application/json"><small>Fusion sans écraser les résultats existants. Aucun jeton ni clé API dans les sauvegardes.</small><button class="secondary" id="u-backupEncrypted">Exporter une sauvegarde chiffrée</button><label for="u-restoreResult">Récupérer une mission depuis un ZIP ou resultat.json</label><input type="file" id="u-restoreResult" accept=".zip,.json,application/json,application/zip"><small>Reconstitue le titre, l’objectif et les résultats d’une ancienne mission, même si elle a disparu de l’iPhone.</small><p id="u-snapshotStatus" class="muted"></p><button class="secondary" id="u-restoreSnapshot">Récupérer la copie locale précédente</button></div>
+<div class="panel"><h3>Périmètre V12.5 · Universal</h3><p>Six espaces, rapports formatés, sauvegarde locale et chiffrée exportable, orchestration automatique. Le moteur Isuzu est préservé. Pas de parseur PDF/Excel natif, de recherche web autonome ou de moteur de calcul financier dédié.</p></div></section></main>
 <nav id="bottomNav" aria-label="Navigation principale">
 <button data-section="dashboard"><span aria-hidden="true">⌂</span>Accueil</button>
-<button data-section="spaces"><span aria-hidden="true">⊕</span>Mission</button>
-<button data-section="agents"><span aria-hidden="true">◈</span>Agents</button>
-<button data-section="history"><span aria-hidden="true">▤</span>Livrables</button>
+<button data-section="spaces"><span aria-hidden="true">⊕</span>Créer</button>
+<button data-section="u-missions"><span aria-hidden="true">▤</span>Missions</button>
 <button data-section="settingsPanel"><span aria-hidden="true">⚙</span>Réglages</button>
 </nav>
+<div id="printReport" aria-hidden="true"></div>
 <script>
 "use strict";
 
@@ -165,7 +169,6 @@ function message(text){
 function controls(value){
   connected=value;
   el("launch").disabled=!value||!el("allowLive").checked;
-  el("refresh").disabled=!value;
   el("connection").textContent=value?"Connecté":"Hors ligne";
   el("repoInput").disabled=value;
 }
@@ -206,7 +209,7 @@ window.accUniversalBackend={
   const state=universalBackendState();if(!state.allowed)throw Error("Connecte un moteur privé de test.");
   const response=await api("/actions/workflows/"+universalWorkflow+"/runs?per_page=100");
   if(session!==state.session||repo!==state.repo||!connected)throw Error("Connexion modifiée.");
-  return {repo:state.repo,runs:(response.workflow_runs||[]).filter(r=>r.display_title==="Universal "+id&&/^\d+$/.test(String(r.id)))};
+  return {repo:state.repo,runs:(response.workflow_runs||[]).filter(r=>(id===null?typeof r.display_title==="string"&&r.display_title.startsWith("Universal "):r.display_title==="Universal "+id)&&/^\d+$/.test(String(r.id)))};
  },
  async artifact(runId){
   const state=universalBackendState();if(!state.allowed||!/^\d+$/.test(String(runId)))throw Error("Connexion de test requise.");
@@ -247,7 +250,6 @@ async function refresh(){
     return;
   }
 
-  el("last").textContent=runs[0].conclusion||runs[0].status;
 
   for(const run of runs){
     const div=document.createElement("div");
@@ -293,11 +295,12 @@ async function connect(saved=""){
     const info=await api("");if(!info.private||info.full_name?.toLowerCase()!==repo.toLowerCase())throw Error("Dépôt moteur privé requis.");
     await api("/actions/workflows/"+workflow);
     if(attempt!==session)return;controls(true);
-    await refresh();if(attempt!==session)return;
+    await refresh();if(attempt!==session)return;window.accRefreshOverview?.();
     try{localStorage.setItem(storageKey,token);localStorage.setItem(repoKey,repo);if(localStorage.getItem(storageKey)!==token)throw new Error();}catch(e){message("Connexion active, mais stockage local indisponible : le jeton ne sera pas mémorisé.");return;}
     clearInterval(timer);
     timer=setInterval(()=>{
       refresh().catch(e=>message(e.message));
+      window.accRefreshOverview?.();
     },30000);
     message("Connexion GitHub réussie : "+repo+". Jeton mémorisé.");
     // Keep the selected route visible after connecting.
@@ -312,15 +315,15 @@ async function connect(saved=""){
 
 
 // Single-view native-style routing. Every navigation uses a distinct history entry.
-const routeLabels={dashboard:"Tableau de bord",spaces:"Nouvelle mission",command:"Mission Isuzu",htmlImport:"Import HTML local",agents:"Agents IA",history:"Missions et livrables",settingsPanel:"Réglages",aboutPanel:"Informations","u-workspace":"Espace de travail","u-missions":"Missions universelles","u-detail":"Détail de la mission","u-settings":"Sauvegardes"};
-const aliases={universalMissions:"u-missions",localSettings:"u-settings"};
-const roots={dashboard:"dashboard",spaces:"spaces",command:"spaces",htmlImport:"spaces",agents:"agents",history:"history","u-missions":"history","u-detail":"history","u-workspace":"spaces",settingsPanel:"settingsPanel",aboutPanel:"settingsPanel","u-settings":"settingsPanel"};
+const routeLabels={dashboard:"Tableau de bord",spaces:"Nouvelle mission",command:"Mission Isuzu",htmlImport:"Import HTML local",settingsPanel:"Réglages",aboutPanel:"Informations","u-workspace":"Espace de travail","u-missions":"Missions","u-detail":"Détail de la mission","u-settings":"Sauvegardes"};
+const aliases={universalMissions:"u-missions",history:"u-missions",agents:"dashboard",localSettings:"u-settings"};
+const roots={dashboard:"dashboard",spaces:"spaces",command:"spaces",htmlImport:"spaces","u-missions":"u-missions","u-detail":"u-missions","u-workspace":"spaces",settingsPanel:"settingsPanel",aboutPanel:"settingsPanel","u-settings":"settingsPanel"};
 let activeRoute="dashboard",routeDepth=0,activeData={};
 const routeScroll=new Map();
 function normalizeRoute(id){id=aliases[id]||id;return Object.prototype.hasOwnProperty.call(routeLabels,id)?id:"dashboard"}
 function displayRoute(id,restore=false,data={}){
   id=normalizeRoute(id);for(const s of document.querySelectorAll("main > section")){s.hidden=s.id!==id;}
-  activeRoute=id;activeData=data||{};el("pageName").textContent=routeLabels[id]+" · V12.4";
+  activeRoute=id;activeData=data||{};el("pageName").textContent=routeLabels[id]+" · V12.5";
   el("backNav").hidden=id==="dashboard"&&routeDepth===0;
   for(const b of document.querySelectorAll("#bottomNav button")){
     if(b.dataset.section===roots[id])b.setAttribute("aria-current","page");else b.removeAttribute("aria-current");
@@ -362,7 +365,6 @@ el("disconnect").onclick=()=>{
   clearInterval(timer);
   controls(false);
   el("token").value="";
-  el("last").textContent="—";
   el("runs").textContent="Session déconnectée.";
   message("Déconnexion effectuée.");
 };
@@ -404,9 +406,7 @@ el("kxPrepare").onclick=()=>{
   message("Mission prête. Vérifie puis touche « Lancer la mission ».");
 };
 el("preset").onchange=()=>{if(el("preset").value)el("mission").value=el("preset").value;};
-el("refresh").onclick=()=>{
-  refresh().catch(e=>message(e.message));
-};
+
 try{const savedRepo=localStorage.getItem(repoKey);if(savedRepo)el("repoInput").value=savedRepo;const saved=localStorage.getItem(storageKey);if(saved)connect(saved);else message("Première connexion : ouvre Réglages.");}catch(e){message("Stockage local indisponible. Ouvre Réglages.");}
 
 (()=>{
@@ -473,61 +473,206 @@ function getSpace(id){return SPACES.find(s=>s.id===id)}
 function getCurrent(){return missions.find(m=>m.id===current)}
 function validText(v,n){return typeof v==='string'&&v.length<=n}
 function validMission(m){return m&&typeof m==='object'&&validText(m.id,100)&&!!m.id&&!!getSpace(m.space)&&validText(m.title,120)&&!!m.title.trim()&&validText(m.objective,12000)&&!!m.objective.trim()&&Object.hasOwnProperty.call(statusLabels,m.status)&&validText(m.created,40)&&!isNaN(Date.parse(m.created))&&validText(m.updated,40)&&!isNaN(Date.parse(m.updated))&&m.results&&typeof m.results==='object'&&!Array.isArray(m.results)&&Object.keys(m.results).every(k=>STAGES.some(s=>s.id===k)&&m.results[k]&&validText(m.results[k].text,50000)&&validText(m.results[k].model,100))}
-function validateList(list){if(!Array.isArray(list)||list.length>1000||!list.every(validMission)||new Set(list.map(m=>m.id)).size!==list.length)throw Error('Sauvegarde invalide, aucune donnée modifiée.');return list.map(m=>({id:m.id,space:m.space,title:m.title,objective:m.objective,status:m.status,created:m.created,updated:m.updated,results:Object.fromEntries(Object.entries(m.results).map(([k,v])=>[k,{text:v.text,model:v.model}]))}));}
+function cleanExecution(e){return e&&typeof e==="object"&&["waiting","running","done","failed"].includes(e.state)&&typeof e.repo==="string"&&/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(e.repo)&&validText(e.at,40)&&!isNaN(Date.parse(e.at))?{state:e.state,repo:e.repo,at:e.at,active:e.active===true||e.state==="running"}:undefined}
+function validateList(list){if(!Array.isArray(list)||list.length>1000||!list.every(validMission)||new Set(list.map(m=>m.id)).size!==list.length)throw Error('Sauvegarde invalide, aucune donnée modifiée.');return list.map(m=>({id:m.id,space:m.space,title:m.title,objective:m.objective,status:m.status,created:m.created,updated:m.updated,...(cleanExecution(m.execution)?{execution:cleanExecution(m.execution)}:{}),results:Object.fromEntries(Object.entries(m.results).map(([k,v])=>[k,{text:v.text,model:v.model}]))}));}
 try{const raw=localStorage.getItem(KEY);if(raw){try{missions=validateList(JSON.parse(raw))}catch(e){readBlocked=true;storageOK=false;say('Données locales illisibles. Aucun écrasement automatique.')}}}catch(e){storageOK=false;say('Stockage local indisponible : exporte avant de fermer.')}
-function persist(){if(readBlocked){say('Stockage existant illisible : exporte les nouvelles missions, aucune écriture locale.');return false}try{localStorage.setItem(KEY,JSON.stringify(missions));storageOK=true;return true}catch(e){storageOK=false;say('Sauvegarde locale impossible : exporte tes données avant de fermer.');return false}}
+const SNAPSHOT=KEY+'-previous';
+function persist(){if(readBlocked){say('Stockage existant illisible : exporte les nouvelles missions, aucune écriture locale.');return false}try{const old=localStorage.getItem(KEY),next=JSON.stringify(missions);if(old&&old!==next){try{localStorage.setItem(SNAPSHOT,old)}catch(e){/* copie précédente facultative si quota atteint */}}localStorage.setItem(KEY,next);storageOK=true;return true}catch(e){storageOK=false;say('Sauvegarde locale impossible : exporte tes données avant de fermer.');return false}}
 function saved(t){if(persist())say(t)}
 function node(tag,text,cls){const x=document.createElement(tag);if(text!==undefined)x.textContent=text;if(cls)x.className=cls;return x}
 function updated(m){m.updated=new Date().toISOString()}
 function sorted(list){return [...list].sort((a,b)=>b.updated.localeCompare(a.updated))}
-function listInto(id,list){const box=$(id);box.replaceChildren();if(!list.length){box.append(node('p','Aucune mission pour le moment.','muted'));return}for(const m of sorted(list)){const card=node('div',undefined,'entry');const b=node('button');b.type='button';b.append(node('strong',m.title),node('small',getSpace(m.space).name+' · '+statusLabels[m.status]+' · '+new Date(m.updated).toLocaleDateString('fr-FR')));b.onclick=()=>openMission(m.id,id==='spaceList'?'workspace':'missions');card.append(b);box.append(card)}}
-function renderHome(){for(const grid of [el('dashboardSpaces'),el('chooseSpaces')]){grid.replaceChildren();for(const s of SPACES){const b=node('button',undefined,'spaceTile');b.type='button';b.append(node('span',s.icon,'glyph'),node('strong',s.name),node('small',s.desc),node('small',missions.filter(m=>m.space===s.id).length+' mission(s)','count'));b.onclick=()=>{if(window.accRoute()==='u-workspace'&&window.accHasUnsaved?.()&&!confirm('Conserver le brouillon et changer d’espace ?'))return;go('workspace',{space:s.id})};grid.append(b)}}}
+
+const missionStates={waiting:'En attente',running:'En cours',done:'Terminée',failed:'En échec'};
+function actualState(m){
+ if(STAGES.every(s=>m.results[s.id]?.text))return 'done';
+ if(pendingRuns.has(m.id))return 'waiting';if(runStates.get(m.id)?.status==='in_progress')return 'running';if(activeStatuses.has(runStates.get(m.id)?.status))return 'waiting';
+ if(m.execution)return m.execution.state;
+ return 'waiting';
+}
+function recordRun(m,r,repository){
+ const state=r.status==='completed'?r.conclusion==='success'?'done':'failed':r.status==='in_progress'?'running':'waiting';
+ const old=m.execution;const active=r.status!=='completed';if(old?.state===state&&old?.repo===repository&&old?.active===active)return false;
+ m.execution={state,repo:repository,at:new Date().toISOString(),active};return true;
+}
+function resultInfo(m){const count=STAGES.filter(s=>m.results[s.id]?.text).length;return getSpace(m.space).name+' · '+count+'/4 agents'+(count===4?' · '+(m.results.final.model||'').replace(/^google\//,'').replace(/:direct$/,''):'')+' · '+new Date(m.updated).toLocaleDateString('fr-FR')}
+function actionButton(text,fn,cls='secondary'){const b=node('button',text,cls);b.type='button';b.onclick=fn;return b}
+function listInto(id,list){
+ const box=$(id);box.replaceChildren();if(!list.length){box.append(node('p','Aucune mission pour le moment.','muted'));return}
+ for(const m of sorted(list)){const card=node('div',undefined,'entry missionCard');const b=node('button',undefined,'missionLink');b.type='button';const state=actualState(m),badge=node('span',missionStates[state],'missionBadge');badge.setAttribute('data-state',state);b.append(badge,node('strong',m.title),node('small',resultInfo(m)));b.onclick=()=>openMission(m.id,id==='spaceList'?'workspace':id==='recentList'?'home':'missions');card.append(b);
+ if(id==='allList'){const actions=node('div',undefined,'missionActions');const edit=actionButton('Modifier',()=>openMission(m.id,'missions',true));const del=actionButton('Supprimer',()=>removeMission(m.id),'danger');edit.disabled=isRunning(m.id);del.disabled=isRunning(m.id);actions.append(actionButton('Consulter',()=>openMission(m.id,'missions')),edit,del);card.append(actions)}
+ box.append(card)}
+}
+function renderHome(){
+ const grid=el('chooseSpaces');grid.replaceChildren();for(const s of SPACES){const b=node('button',undefined,'spaceTile');b.type='button';b.append(node('span',s.icon,'glyph'),node('strong',s.name),node('small',s.desc));b.onclick=()=>go('workspace',{space:s.id});grid.append(b)}
+ const counts={waiting:0,running:0,done:0,failed:0};for(const m of missions)counts[actualState(m)]++;
+ for(const [k,id] of Object.entries({waiting:'statWaiting',running:'statRunning',done:'statDone',failed:'statFailed'}))$(id).textContent=String(counts[k]);
+ listInto('recentList',sorted(missions).slice(0,5));
+}
+let overviewBusy=false;
+window.accRefreshOverview=async()=>{
+ if(overviewBusy||!window.accUniversalBackend.state().allowed)return;
+ if(!['dashboard','u-missions'].includes(window.accRoute()))return;
+ overviewBusy=true;
+ try{const data=await window.accUniversalBackend.runs(null);let changed=false;const found=new Map();
+ for(const r of data.runs){const id=r.display_title.slice(10),old=found.get(id);if(!old||Number(r.run_number)>Number(old.run_number))found.set(id,r)}
+ for(const m of missions){const r=found.get(m.id),pending=pendingRuns.get(m.id);if(!r||(pending&&Number(r.run_number)<=pending.baseline))continue;pendingRuns.delete(m.id);runStates.set(m.id,r);changed=recordRun(m,r,data.repo)||changed}
+ if(changed)persist();
+ $('overviewStatus').textContent='Missions universelles locales · états GitHub actualisés à '+new Date().toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})+'.';
+ if(window.accRoute()==='dashboard')renderHome();if(window.accRoute()==='u-missions')renderAll();
+ }catch(e){$('overviewStatus').textContent='Suivi GitHub indisponible · derniers états connus.'}finally{overviewBusy=false}
+};
 function renderSpace(){$('sourceStatus').textContent='Ajout local dans l’objectif. PDF et Excel : utiliser les extraits texte ou CSV.';const s=getSpace(space);$('spaceTitle').textContent=s.name;$('spaceDesc').textContent=s.desc;$('isuzuAccess').hidden=space!=='isuzu';$('template').replaceChildren(new Option('Directive libre',''),...TEMPLATES[space].map(([name],i)=>new Option(name,String(i))));$('template').value='';listInto('spaceList',missions.filter(m=>m.space===space))}
 $('template').onchange=()=>{const i=$('template').value;if(i==='')return;const t=TEMPLATES[space][Number(i)];if(!t)return;if(($('title').value||$('objective').value)&&!confirm('Remplacer le brouillon par cette mission type ?')){$('template').value='';return;}$('title').value=t[0];$('objective').value=t[1];};
 $('sourceFile').onchange=async e=>{const f=e.target.files[0],originalSpace=space;if(!f)return;try{if(!/\.(txt|md|csv|json)$/i.test(f.name)||f.size>48000)throw Error('Format texte uniquement, maximum 48 Ko.');const text=await f.text();if(window.accRoute()!=='u-workspace'||space!==originalSpace)throw Error('Espace modifié ; fichier non ajouté.');if(text.includes('\u0000'))throw Error('Fichier non textuel.');const full=$('objective').value+'\n\nSOURCE FOURNIE : '+f.name+'\n'+text;if(full.length>12000)throw Error('Objectif limité à 12 000 caractères ; ajoute un extrait plus court.');$('objective').value=full;$('sourceStatus').textContent='Source ajoutée localement. Aucun envoi.';}catch(e){$('sourceStatus').textContent=e.message;}finally{e.target.value='';}};
 
-function renderAll(){const f=$('filter').value;listInto('allList',missions.filter(m=>!f||m.space===f))}
+function renderAll(){const f=$('filter').value,q=$('search').value.trim().toLowerCase(),st=$('statusFilter').value;listInto('allList',missions.filter(m=>(!f||m.space===f)&&(!st||actualState(m)===st)&&(!q||(m.title+' '+m.objective).toLowerCase().includes(q))));$('legacyRuns').hidden=!!(q||st||(f&&f!=='isuzu'))}
 function go(page,data={}){return window.accGo(({home:'dashboard',workspace:'u-workspace',missions:'u-missions',detail:'u-detail',github:'command',settings:'u-settings'})[page]||page,{data})}
 const workspaceDrafts=new Map(),detailDrafts=new Map();
 window.accCapture=()=>{if(window.accRoute()==='u-workspace')workspaceDrafts.set(space,{title:$('title').value,objective:$('objective').value});if(window.accRoute()==='u-detail'&&getCurrent())detailDrafts.set(current,{title:$('editTitle').value,objective:$('editObjective').value,status:$('missionStatus').value})};
 window.accUniversalRender=(id,data={})=>{
  stopTracking();
  if(id==='dashboard'||id==='spaces')renderHome();
+ if(id==='dashboard'||id==='u-missions')window.accRefreshOverview();
  if(id==='u-workspace'){space=getSpace(data.space)?data.space:'isuzu';const d=workspaceDrafts.get(space);$('title').value=d?.title||'';$('objective').value=d?.objective||'';renderSpace()}
  if(id==='u-missions')renderAll();
- if(id==='u-detail'){const m=missions.find(x=>x.id===data.mission);if(!m){window.accGo('u-missions',{replace:true,force:true});return}$('allowGemini').checked=false;current=m.id;back=data.origin||'missions';const d=detailDrafts.get(current);$('detailTitle').textContent=m.title;$('detailSpace').textContent=getSpace(m.space).name;$('editTitle').value=d?.title??m.title;$('editObjective').value=d?.objective??m.objective;$('missionStatus').value=d?.status??m.status;$('editPanel').open=false;renderReadOnly(m);renderAutoPanel(m)}
+ if(id==='u-settings'){try{$('snapshotStatus').textContent=localStorage.getItem(SNAPSHOT)?'Copie précédente disponible sur cet appareil.':'Aucune copie précédente sur cet appareil.'}catch(e){$('snapshotStatus').textContent='Stockage local indisponible.'}}
+ if(id==='u-detail'){const m=missions.find(x=>x.id===data.mission);if(!m){window.accGo('u-missions',{replace:true,force:true});return}$('allowGemini').checked=false;current=m.id;back=data.origin||'missions';const d=detailDrafts.get(current);$('detailTitle').textContent=m.title;$('detailSpace').textContent=getSpace(m.space).name;$('editTitle').value=d?.title??m.title;$('editObjective').value=d?.objective??m.objective;$('missionStatus').value=d?.status??m.status;$('editPanel').open=!!data.edit;renderReadOnly(m);renderAutoPanel(m)}
 };
 window.accHasUnsaved=()=>{if(window.accRoute()==='u-workspace')return !!($('title').value.trim()||$('objective').value.trim());if(window.accRoute()==='command')return !!el('mission').value.trim();if(window.accRoute()!=='u-detail')return false;const m=getCurrent();if(!m)return false;return $('editTitle').value!==m.title||$('editObjective').value!==m.objective||$('missionStatus').value!==m.status};
-$('filter').append(new Option('Tous les espaces',''),...SPACES.map(s=>new Option(s.name,s.id)));$('filter').onchange=renderAll;
+$('filter').append(new Option('Tous les espaces',''),...SPACES.map(s=>new Option(s.name,s.id)));$('filter').onchange=renderAll;$('statusFilter').onchange=renderAll;$('search').oninput=renderAll;
 $('newMission').onsubmit=e=>{e.preventDefault();const title=$('title').value.trim(),objective=$('objective').value.trim();if(!title||!objective)return say('Titre et objectif requis.');if(missions.length>=1000)return say('Limite de 1 000 missions atteinte.');const time=new Date().toISOString();const id=globalThis.crypto?.randomUUID?.()||Date.now()+'-'+Math.random().toString(36).slice(2);const m={id,space,title,objective,status:'draft',created:time,updated:time,results:{}};missions.push(m);saved('Mission créée.');e.target.reset();openMission(id,'workspace')};
-function openMission(id,origin){if(!missions.some(x=>x.id===id))return;go('detail',{mission:id,origin})}
+function openMission(id,origin,edit=false){if(!missions.some(x=>x.id===id))return;go('detail',{mission:id,origin,edit})}
 
-$('saveMission').onclick=()=>{const m=getCurrent();if(!m)return;const title=$('editTitle').value.trim(),objective=$('editObjective').value.trim();if(!title||!objective)return say('Titre et objectif requis.');if((title!==m.title||objective!==m.objective)&&Object.keys(m.results).length){say('Cette mission possède des résultats. Crée une nouvelle mission pour changer son objectif.');return}if((title!==m.title||objective!==m.objective)&&isRunning(m.id)){say('Mission en cours : attends la fin avant de modifier.');return}m.title=title;m.objective=objective;m.status=$('missionStatus').value;updated(m);$('detailTitle').textContent=m.title;saved('Mission enregistrée.');$('editPanel').open=false;};
+$('saveMission').onclick=()=>{
+ const m=getCurrent();if(!m)return;const title=$('editTitle').value.trim(),objective=$('editObjective').value.trim();if(!title||!objective)return say('Titre et objectif requis.');
+ if(isRunning(m.id))return say('Mission en cours : attends la fin avant de modifier.');
+ if((title!==m.title||objective!==m.objective)&&(Object.keys(m.results).length||m.execution?.state==='done')){
+  if(missions.length>=1000)return say('Limite de 1 000 missions atteinte.');
+  if(!confirm('Créer une nouvelle version de la mission et conserver le rapport original ?'))return;
+  const t=new Date().toISOString(),id=globalThis.crypto?.randomUUID?.()||Date.now()+'-'+Math.random().toString(36).slice(2);
+  missions.push({id,space:m.space,title,objective,status:'draft',created:t,updated:t,results:{}});
+  detailDrafts.delete(m.id);$('editTitle').value=m.title;$('editObjective').value=m.objective;$('missionStatus').value=m.status;
+  window.accGo('u-detail',{force:true,data:{mission:id,origin:'missions'}});saved('Nouvelle version créée. Lance-la quand tu es prêt. Le rapport original est conservé.');return;
+ }
+ m.title=title;m.objective=objective;m.status=$('missionStatus').value;
+ if(m.execution?.state==='failed'&&!Object.keys(m.results).length){delete m.execution;runStates.delete(m.id)}
+ updated(m);$('detailTitle').textContent=m.title;detailDrafts.delete(m.id);saved('Mission enregistrée.');$('editPanel').open=false;
+};
+// Rendu local sans HTML interprété, sans liens actifs ni ressources distantes.
+function richReport(source){
+ const root=node('div',undefined,'richReport');
+ const mathNS='http://www.w3.org/1998/Math/MathML';
+ const mathSymbols={times:'×',cdot:'·',div:'÷',pm:'±',mp:'∓',approx:'≈',le:'≤',leq:'≤',ge:'≥',geq:'≥',neq:'≠',infty:'∞',rightarrow:'→',leftarrow:'←',alpha:'α',beta:'β',gamma:'γ',delta:'δ',Delta:'Δ',theta:'θ',lambda:'λ',mu:'μ',pi:'π',sigma:'σ',Sigma:'Σ',sum:'∑',prod:'∏',int:'∫',rho:'ρ',tau:'τ',omega:'ω',Omega:'Ω', '%':'%', '$':'$', '_':'_', '{':'{','}':'}','&':'&', ',':' ', ';':' ', ':':' ','!':'',' ':' '};
+ function tex(raw,display){
+  // Le modèle double parfois les antislashs dans les commandes TeX.
+  raw=raw.replace(/\\\\(?=[A-Za-z,%;:_!$#&{}])/g,'\\');
+  if(raw.length>1500||!document.createElementNS)return node('code',raw);
+  let i=0,depth=0,n=0;
+  const el=(tag,t)=>{const x=document.createElementNS(mathNS,tag);if(t!==undefined)x.textContent=t;return x};
+  const row=()=>el('mrow');
+  function group(){if(raw[i]!=='{')return atom();i++;const x=seq('}');if(raw[i]!=='}')throw Error('group');i++;return x}
+  function atom(){
+   if(++n>1000||++depth>40)throw Error('limit');
+   let x;const c=raw[i++];
+   if(c===undefined)throw Error('end');
+   if(c==='{'){i--;x=group()}
+   else if(c==='\\'){
+    const m=raw.slice(i).match(/^[a-zA-Z]+|^./);if(!m)throw Error('command');const k=m[0];i+=k.length;
+    if(k==='frac'||k==='dfrac'||k==='tfrac'){x=el('mfrac');x.append(group(),group())}
+    else if(k==='sqrt'){x=el('msqrt');x.append(group())}
+    else if(['text','mathrm','mathbf','operatorname','textbf'].includes(k)){
+     if(raw[i++]!=='{')throw Error('text');let end=raw.indexOf('}',i);if(end<0)throw Error('text');const t=raw.slice(i,end).replace(/\\([%$#&_{}])/g,'$1');i=end+1;x=el('mtext',t)
+    }else if(k==='left'||k==='right'){x=atom()}
+    else if(Object.hasOwn(mathSymbols,k)){x=el('mo',mathSymbols[k])}
+    else if(k==='quad'||k==='qquad'){x=el('mtext','　')}
+    else throw Error('unsupported');
+   }else if(/[0-9]/.test(c)){const v=raw.slice(i).match(/^[0-9.]*/)[0];i+=v.length;x=el('mn',c+v)}
+   else if(/[a-zA-Z]/.test(c)){x=el('mi',c)}
+   else if(/\s/.test(c))x=el('mtext',' ');
+   else if(c==='}'||c==='^'||c==='_')throw Error('syntax');
+   else x=el('mo',c);
+   depth--;return x;
+  }
+  function seq(end){const r=row();while(i<raw.length&&raw[i]!==end){let a=atom(),sub=null,sup=null;while(raw[i]==='_'||raw[i]==='^'){const k=raw[i++];if(k==='_'){if(sub)throw Error('duplicate');sub=group()}else{if(sup)throw Error('duplicate');sup=group()}}if(sub||sup){const v=el(sub&&sup?'msubsup':sub?'msub':'msup');v.append(a);if(sub)v.append(sub);if(sup)v.append(sup);a=v}r.append(a)}return r}
+  try{const m=el('math');if(display)m.setAttribute('display','block');m.append(seq(null));if(i!==raw.length)throw Error('syntax');return m}catch(e){return node('code',raw,'mathFallback')}
+ }
+ function inline(parent,s,level=0){
+  if(level>8){parent.append(document.createTextNode(s));return}
+  const re=/`([^`\n]+)`|\$\$([\s\S]+?)\$\$|\\\[([\s\S]+?)\\\]|\\\(([\s\S]+?)\\\)|\$([^$\n]+?)\$|\*\*([^*\n]+)\*\*|__([^_\n]+)__|\*([^*\n]+)\*|_([^_\n]+)_|~~([^~\n]+)~~/g;
+  let last=0,m;while((m=re.exec(s))){parent.append(document.createTextNode(s.slice(last,m.index)));if(m[1]!==undefined)parent.append(node('code',m[1]));else if(m.slice(2,6).some(x=>x!==undefined))parent.append(tex(m[2]??m[3]??m[4]??m[5],m[2]!==undefined||m[3]!==undefined));else{const a=node(m[6]||m[7]?'strong':m[10]?'s':'em');inline(a,m[6]??m[7]??m[8]??m[9]??m[10],level+1);parent.append(a)}last=re.lastIndex}
+  parent.append(document.createTextNode(s.slice(last)));
+ }
+ const lines=String(source).replace(/\r\n?/g,'\n').split('\n');let k=0;
+ const cells=s=>s.trim().replace(/^\||\|$/g,'').split(/(?<!\\)\|/).map(x=>x.trim().replace(/\\\|/g,'|'));
+ const separator=s=>s.includes('|')&&cells(s).every(x=>/^:?-{3,}:?$/.test(x));
+ const special=s=>/^\s*(?:#{1,6}\s|[-*+]\s|\d+\.\s|>\s?|```|\$\$|\\\[|(?:-{3,}|\*{3,})\s*$)/.test(s);
+ while(k<lines.length){
+  const line=lines[k++];if(!line.trim())continue;
+  if(/^\s*```/.test(line)){let a=[];while(k<lines.length&&!/^\s*```/.test(lines[k]))a.push(lines[k++]);if(k<lines.length)k++;const p=node('pre');p.append(node('code',a.join('\n')));root.append(p);continue}
+  const heading=line.match(/^\s*(#{1,6})\s+(.+)$/);if(heading){const h=node('h'+Math.min(4,heading[1].length+1));inline(h,heading[2]);root.append(h);continue}
+  if(/^\s*(?:-{3,}|\*{3,})\s*$/.test(line)){root.append(node('hr'));continue}
+  if(line.includes('|')&&k<lines.length&&separator(lines[k])){
+   const wrap=node('div',undefined,'reportTable'),t=node('table'),head=node('thead'),body=node('tbody');const cols=cells(line);k++;
+   function tr(arr,tag){const r=node('tr');for(let j=0;j<cols.length;j++){const c=node(tag);inline(c,arr[j]||'');r.append(c)}return r}
+   head.append(tr(cols,'th'));while(k<lines.length&&lines[k].trim()&&lines[k].includes('|'))body.append(tr(cells(lines[k++]),'td'));t.append(head,body);wrap.append(t);root.append(wrap);continue;
+  }
+  const lm=line.match(/^\s*([-*+]|\d+\.)\s+(.+)$/);
+  if(lm){const ordered=/\d/.test(lm[1]),l=node(ordered?'ol':'ul');if(ordered)l.setAttribute('start',String(parseInt(lm[1])));let item=lm;
+   while(item){const li=node('li');inline(li,item[2]);l.append(li);const next=lines[k]?.match(/^\s*([-*+]|\d+\.)\s+(.+)$/);if(!next||/\d/.test(next[1])!==ordered)break;item=next;k++}root.append(l);continue}
+  if(/^\s*>/.test(line)){const a=[line.replace(/^\s*>\s?/,'')];while(k<lines.length&&/^\s*>/.test(lines[k]))a.push(lines[k++].replace(/^\s*>\s?/,''));const q=node('blockquote');inline(q,a.join('\n'));root.append(q);continue}
+  if(/^\s*(?:\$\$|\\\[)/.test(line)){const start=line.trim().startsWith('$$')?'$$':'\\[';const end=start==='$$'?'$$':'\\]';let math=line.trim().slice(2);while(!math.includes(end)&&k<lines.length)math+='\n'+lines[k++];if(math.includes(end)){const suffix=math.slice(math.indexOf(end)+2);root.append(tex(math.slice(0,math.indexOf(end)),true));if(suffix.trim()){const p=node('p');inline(p,suffix);root.append(p)}continue}const p=node('p');p.textContent=start+math;root.append(p);continue}
+  const p=node('p');let s=line;while(k<lines.length&&lines[k].trim()&&!special(lines[k])&&!(lines[k].includes('|')&&separator(lines[k+1]||'')))s+='\n'+lines[k++];inline(p,s);root.append(p)
+ }
+ return root;
+}
+
 function renderReadOnly(m){
  const box=$('readResults');box.replaceChildren();
- const count=STAGES.filter(s=>m.results[s.id]?.text).length;
- $('resultsCount').textContent=count+' / 4 résultats disponibles.';
- for(const s of [...STAGES].reverse()){const r=m.results[s.id],d=node('details',undefined,'agentResult');
-  d.append(node('summary',s.name+(r?.text?' · Disponible':' · En attente')));
-  if(r?.text){d.open=s.id==='final';d.append(node('small',r.model||'Modèle non renseigné'),node('pre',r.text));}
-  else d.append(node('p','Le résultat apparaît après récupération du livrable.','muted'));
-  box.append(d);
- }
+ const final=m.results.final,count=STAGES.filter(s=>m.results[s.id]?.text).length;
+ $('resultsCount').textContent=count+' / 4 résultats récupérés.';
+ $('progress').setAttribute('aria-valuenow',String(count));$('progressFill').style.width=(count*25)+'%';
+ $('progressSteps').replaceChildren(...STAGES.map(s=>{const done=!!m.results[s.id]?.text;const x=node('span',(done?'✓ ':'○ ')+s.name);x.setAttribute('data-done',String(done));return x}));
+ $('exportPDF').disabled=!final?.text;
+ if(final?.text){const f=node('div',undefined,'finalReport');f.append(node('h3','Rapport final'),node('small',final.model||'Modèle non renseigné'),richReport(final.text));if(m.results.audit?.model===final.model)f.append(node('p','Audit et consolidation réalisés par le même modèle. Validation humaine recommandée.','muted'));box.append(f)}
+ else box.append(node('p','Le rapport final apparaît après récupération du livrable.','muted'));
+ const agents=node('details',undefined,'agentResult');agents.append(node('summary','Détails des quatre agents'));
+ for(const stage of STAGES){const r=m.results[stage.id],d=node('details',undefined,'agentResult');d.append(node('summary',stage.name+(r?.text?' · Disponible':' · En attente')));if(r?.text)d.append(node('small',r.model||'Modèle non renseigné'),richReport(r.text));else d.append(node('p','Résultat non récupéré.','muted'));agents.append(d)}
+ box.append(agents);
 }
+$('exportPDF').onclick=()=>{const m=getCurrent();if(!m?.results.final?.text)return;const target=el('printReport');target.replaceChildren(node('h1',m.title),node('p',getSpace(m.space).name+' · '+new Date(m.updated).toLocaleDateString('fr-FR')),node('h2','Objectif'),node('p',m.objective),node('h2','Rapport final'),node('small',m.results.final.model),richReport(m.results.final.text));if(m.results.audit?.model===m.results.final.model)target.append(node('p','Audit et consolidation par le même modèle. Validation humaine recommandée.'));window.print()};
 function download(name,text,type){const url=URL.createObjectURL(new Blob([text],{type}));const a=node('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)}
 $('exportMission').onclick=()=>{const m=getCurrent();if(!m)return;const md=['# '+m.title,'Espace : '+getSpace(m.space).name+'\nStatut : '+statusLabels[m.status],'## Objectif\n'+m.objective,...STAGES.map(s=>'## '+s.name+'\nIA : '+(m.results[s.id]?.model||'Non renseignée')+'\n\n'+(m.results[s.id]?.text||'En attente'))].join('\n\n');download('ACC-'+m.id+'.md',md,'text/markdown;charset=utf-8')};
-$('deleteMission').onclick=()=>{const m=getCurrent();if(!m||isRunning(m.id)||!confirm('Supprimer définitivement cette mission locale ?'))return;missions=missions.filter(x=>x.id!==m.id);detailDrafts.delete(m.id);current=null;saved('Mission supprimée.');window.accGo(back==='workspace'?'u-workspace':'u-missions',{replace:true,force:true,data:{space:m.space}})};
+function removeMission(id){const m=missions.find(x=>x.id===id);if(!m||isRunning(id)||!confirm('Supprimer définitivement la mission locale « '+m.title+' » ? Les exécutions GitHub ne seront pas effacées.'))return;
+ missions=missions.filter(x=>x.id!==id);detailDrafts.delete(id);if(current===id){$('editTitle').value=m.title;$('editObjective').value=m.objective;current=null}saved('Mission supprimée.');if(window.accRoute()==='u-detail')window.accGo('u-missions',{replace:true,force:true});else renderAll();renderHome()}
+$('deleteMission').onclick=()=>{const m=getCurrent();if(m)removeMission(m.id)};
 $('backup').onclick=()=>download('ACC-V12-sauvegarde-'+new Date().toISOString().slice(0,10)+'.json',JSON.stringify({format:FORMAT,missions},null,2),'application/json');
-$('restore').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{if(f.size>20*1024*1024)throw Error('Sauvegarde supérieure à 20 Mo.');const data=JSON.parse(await f.text());if(data.format!==FORMAT)throw Error('Format V12 attendu.');const incoming=validateList(data.missions);const ids=new Set(missions.map(m=>m.id));const add=incoming.filter(m=>!ids.has(m.id));if(missions.length+add.length>1000)throw Error('Limite de 1 000 missions dépassée.');if(!confirm('Importer '+add.length+' mission(s), sans écraser les '+(incoming.length-add.length)+' déjà présentes ?'))return;missions.push(...add);saved(add.length+' mission(s) importée(s).')}catch(err){say(err.message)}finally{e.target.value=''}};
+
+function mergeHistory(incoming){
+ const existing=new Map(missions.map(m=>[m.id,m]));const additions=incoming.filter(x=>!existing.has(x.id));
+ if(missions.length+additions.length>1000)throw Error('Limite de 1 000 missions dépassée.');
+ const enrich=incoming.filter(x=>{const y=existing.get(x.id);return y&&x.space===y.space&&x.title===y.title&&x.objective===y.objective&&Object.keys(x.results).some(k=>!y.results[k]?.text)});
+ if(!confirm('Récupérer '+additions.length+' mission(s) et compléter '+enrich.length+' mission(s) existante(s) ? Aucun résultat existant ne sera écrasé.'))return;
+ for(const x of enrich){const y=existing.get(x.id);for(const [k,r] of Object.entries(x.results))if(!y.results[k]?.text)y.results[k]=r;if(y.status==='draft'&&Object.keys(y.results).length)y.status='active';updated(y)}
+ missions.push(...additions);saved(additions.length+' mission(s) importée(s), '+enrich.length+' complétée(s).');renderHome();
+}
+const b64=b=>{let s='';for(let i=0;i<b.length;i+=8192)s+=String.fromCharCode(...b.subarray(i,i+8192));return btoa(s)};
+const unb64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function backupKey(password,salt){const material=await crypto.subtle.importKey('raw',new TextEncoder().encode(password),'PBKDF2',false,['deriveKey']);return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:600000,hash:'SHA-256'},material,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])}
+$('backupEncrypted').onclick=async()=>{try{if(!globalThis.crypto?.subtle)throw Error('Chiffrement indisponible dans ce navigateur.');const password=prompt('Mot de passe de sauvegarde (12 caractères minimum). À conserver : il sera indispensable à la restauration.');if(password===null)return;if(password.length<12)throw Error('Mot de passe trop court.');if(prompt('Confirmer le mot de passe')!==password)throw Error('Les mots de passe ne correspondent pas.');const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12)),key=await backupKey(password,salt),cipher=await crypto.subtle.encrypt({name:'AES-GCM',iv},key,new TextEncoder().encode(JSON.stringify({format:FORMAT,missions})));download('ACC-V12-chiffre-'+new Date().toISOString().slice(0,10)+'.json',JSON.stringify({format:'ACC_V12_ENCRYPTED_V1',salt:b64(salt),iv:b64(iv),cipher:b64(new Uint8Array(cipher))}),'application/json');say('Sauvegarde chiffrée préparée.')}catch(e){say(e.message)}};
+$('restore').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{if(f.size>30*1024*1024)throw Error('Sauvegarde supérieure à 30 Mo.');let data=JSON.parse(await f.text());if(data.format==='ACC_V12_ENCRYPTED_V1'){const password=prompt('Mot de passe de sauvegarde');if(password===null)return;try{const salt=unb64(data.salt),iv=unb64(data.iv);if(salt.length!==16||iv.length!==12)throw Error();const key=await backupKey(password,salt),plain=await crypto.subtle.decrypt({name:'AES-GCM',iv},key,unb64(data.cipher));data=JSON.parse(new TextDecoder().decode(plain))}catch(e){throw Error('Mot de passe incorrect ou sauvegarde chiffrée endommagée.')}}if(data.format!==FORMAT)throw Error('Format V12 attendu.');mergeHistory(validateList(data.missions))}catch(err){say(err.message)}finally{e.target.value=''}};
+$('restoreSnapshot').onclick=()=>{try{const raw=localStorage.getItem(SNAPSHOT);if(!raw)throw Error('Aucune copie précédente.');mergeHistory(validateList(JSON.parse(raw)))}catch(e){say(e.message)}};
+$('restoreResult').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{if(f.size>2000000)throw Error('Livrable trop volumineux.');const d=/\.zip$/i.test(f.name)?await readZipResult(await f.arrayBuffer()):JSON.parse(await f.text());if(d.format!=='ACC_UNIVERSAL_RESULT_V1'||!['complete','incomplete'].includes(d.status)||typeof d.mission_id!=='string'||!/^[a-zA-Z0-9_-]+$/.test(d.mission_id))throw Error('Livrable universel invalide.');const now=new Date().toISOString();mergeHistory(validateList([{id:d.mission_id,space:d.space,title:d.title,objective:d.objective,status:Object.keys(d.results||{}).length?'active':'draft',created:now,updated:now,results:d.results}]))}catch(err){say(err.message)}finally{e.target.value=''}};
+
 
 const autoState=new Map(),runStates=new Map(),pendingRuns=new Map(),fetchAttempted=new Set();
 let autoBusy=false,trackingTimer=null,trackingEpoch=0,refreshBusy=false;
 const activeStatuses=new Set(['queued','in_progress','requested','waiting','pending']);
 function visibleMission(id){return getCurrent()?.id===id&&window.accRoute()==='u-detail';}
-function isRunning(id){return pendingRuns.has(id)||activeStatuses.has(runStates.get(id)?.status);}
+function isRunning(id){return pendingRuns.has(id)||activeStatuses.has(runStates.get(id)?.status)||missions.find(m=>m.id===id)?.execution?.active===true;}
 function stopTracking(){trackingEpoch++;if(trackingTimer!==null){clearTimeout(trackingTimer);trackingTimer=null;}}
 function autoNotice(id,text){autoState.set(id,text);if(visibleMission(id))$('autoStatus').textContent=text;}
-function buttonState(m){$('runAuto').disabled=autoBusy||isRunning(m.id);$('runAuto').textContent=isRunning(m.id)?'Mission en cours…':'Lancer la mission';$('deleteMission').disabled=isRunning(m.id);}
+function buttonState(m){$('runAuto').disabled=autoBusy||isRunning(m.id)||Object.keys(m.results).length>0||m.execution?.state==='done';$('runAuto').textContent=isRunning(m.id)?'Mission en cours…':Object.keys(m.results).length?'Résultats disponibles':m.execution?.state==='done'?'Mission terminée':'Lancer la mission';$('deleteMission').disabled=isRunning(m.id);}
 function renderAutoPanel(m){
  $('autoRuns').replaceChildren();$('liveStatus').hidden=true;$('autoRecovery').open=false;
  $('autoStatus').textContent=autoState.get(m.id)||(window.accUniversalBackend.state().allowed?'Prête à démarrer.':'Connecte ton moteur privé dans Réglages.');
@@ -538,7 +683,7 @@ function showStatus(m,r,keepNotice=false){
  const box=$('liveStatus');box.hidden=false;box.textContent=labelRun(r)+' · Mission #'+r.run_number;
  box.setAttribute('data-state',r.status!=='completed'?'running':r.conclusion==='success'?'success':'failure');
  if(keepNotice){buttonState(m);return;}
- if(r.status!=='completed')autoNotice(m.id,'GitHub confirme : '+labelRun(r)+'. Actualisation automatique.');
+ if(r.status!=='completed')autoNotice(m.id,'GitHub confirme : '+labelRun(r)+'. Les résultats par agent sont confirmés après récupération du livrable.');
  else if(r.conclusion==='success')autoNotice(m.id,'Mission terminée. Récupération du livrable…');
  else autoNotice(m.id,'La mission n’a pas abouti. Récupération du diagnostic…');
  buttonState(m);
@@ -585,7 +730,8 @@ function applyResult(m,d){
  if(!keys.every(k=>STAGES.some(s=>s.id===k)&&validText(d.results[k]?.text,50000)&&d.results[k].text.trim()&&validText(d.results[k]?.model,100)))throw Error('Étapes de résultat invalides.');
  const add=keys.filter(k=>!m.results[k]?.text);
  for(const k of add)m.results[k]={text:d.results[k].text,model:d.results[k].model};
- if(add.length){if(m.status==='draft')m.status='active';$('missionStatus').value=m.status;updated(m);saved('Résultats récupérés.');renderReadOnly(m);}
+ if(d.status==='incomplete'||d.status==='complete'){const state=d.status==='incomplete'?'failed':Object.keys(m.results).length===4?'done':'waiting';const repository=window.accUniversalBackend.state().repo;if(repository&&/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(repository)){m.execution={state,repo:repository,at:new Date().toISOString(),active:false};persist();}}
+ if(add.length){if(m.status==='draft')m.status='active';$('missionStatus').value=m.status;updated(m);saved('Résultats récupérés.');renderReadOnly(m);buttonState(m);}
  if(d.status==='incomplete'){const why=typeof d.error==='string'?d.error.slice(0,350):'Cause non fournie.';autoNotice(m.id,'Échec : '+why+(add.length?' Résultats partiels conservés.':''));}
  else autoNotice(m.id,(Object.keys(m.results).length===4?'Rapport disponible.':'Résultats disponibles : '+Object.keys(m.results).length+'/4.')+' Vérifie avant validation.');
 }
@@ -610,10 +756,10 @@ async function refreshMission(id,epoch){
   const latest=pending?list.find(r=>Number(r.run_number)>pending.baseline):list[0];
   if(!latest){
    if(pending&&Date.now()-pending.time<120000){again=true;autoNotice(id,'Mission envoyée. En attente de son apparition sur GitHub.');}
-   else{pendingRuns.delete(id);autoNotice(id,pending?'Exécution non retrouvée. Vérifie GitHub avant de relancer.':'Aucune exécution trouvée.');}
+   else{pendingRuns.delete(id);if(pending&&m.execution?.active){m.execution.active=false;persist();}autoNotice(id,pending?'Exécution non retrouvée. Vérifie GitHub avant de relancer.':'Aucune exécution trouvée.');}
    buttonState(m);return;
   }
-  pendingRuns.delete(id);runStates.set(id,latest);
+  pendingRuns.delete(id);runStates.set(id,latest);if(recordRun(m,latest,d.repo))persist();
   const marker=String(latest.id)+':'+String(latest.run_attempt||1);
   showStatus(m,latest,latest.status==='completed'&&fetchAttempted.has(marker));
   const link=node('a','Détails et ZIP sur GitHub');link.href='https://github.com/'+d.repo+'/actions/runs/'+latest.id;link.target='_blank';link.rel='noopener noreferrer';box.append(link);
@@ -627,7 +773,7 @@ $('runAuto').onclick=async()=>{
  const m=getCurrent();if(!m||autoBusy||isRunning(m.id)||refreshBusy)return;
  if(window.accHasUnsaved()){autoNotice(m.id,'Enregistre d’abord la mission.');return;}
  if(!window.accUniversalBackend.state().allowed){autoNotice(m.id,'Connecte ton moteur privé de test dans Réglages.');return;}
- if(Object.keys(m.results).length){autoNotice(m.id,'Cette mission contient déjà des résultats. Crée une nouvelle mission pour une nouvelle analyse.');return;}
+ if(Object.keys(m.results).length||m.execution?.state==='done'){autoNotice(m.id,'Cette mission contient déjà des résultats. Crée une nouvelle mission pour une nouvelle analyse.');return;}
  const allowGemini=$('allowGemini').checked;
  if(!confirm(allowGemini?'Lancer les quatre agents ? GitHub et OpenRouter, puis Gemini gratuit si nécessaire. Les données ne doivent être ni confidentielles ni personnelles.':'Lancer les quatre agents ? La mission et ses sources seront envoyées à GitHub et OpenRouter.'))return;
  $('allowGemini').checked=false;
@@ -638,7 +784,7 @@ $('runAuto').onclick=async()=>{
   if(info.runs.some(r=>activeStatuses.has(r.status))){runStates.set(id,info.runs.find(r=>activeStatuses.has(r.status)));autoNotice(id,'Une mission est déjà en cours.');return;}
   const baseline=Math.max(0,...info.runs.map(r=>Number(r.run_number)||0));
   await window.accUniversalBackend.dispatch({mission_id:m.id,space:m.space,title:m.title,objective:m.objective,allow_gemini:allowGemini?"true":"false"});
-  pendingRuns.set(id,{baseline,time:Date.now()});autoNotice(id,'Mission envoyée. Suivi automatique en cours.');
+  pendingRuns.set(id,{baseline,time:Date.now()});m.execution={state:'waiting',repo:info.repo,at:new Date().toISOString(),active:true};persist();autoNotice(id,'Mission envoyée. Suivi automatique en cours.');
  }catch(e){autoNotice(id,e.message);}
  finally{autoBusy=false;if(visibleMission(id)){buttonState(m);stopTracking();trackingTimer=setTimeout(()=>refreshMission(id,trackingEpoch),1000);}}
 };
